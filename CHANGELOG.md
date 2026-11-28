@@ -14,10 +14,11 @@ Format: [YYYY-MM-DD] — Description of change
 
 ### Completed
 
-- [10-hearts] — [Fall 26 > javaProgramming > Week 10] Wk10 Checkpoint completed and dropped from the annotation (Mod4Lab1, Mod4Lab2, Mod4Lab3 remaining)
-- [10-hearts] — [Fall 26 > javaProgramming > Week 10] Mod4Lab1 completed and dropped from the annotation (Mod4Lab2, Mod4Lab3 remaining)
-- [10-hearts] — [Fall 26 > javaProgramming > Week 10] Mod4Lab2 completed and dropped from the annotation (Mod4Lab3 remaining)
-- [10-hearts] — [Fall 26 > javaProgramming > Week 10] marked complete; Mod4Lab3 closed out the last remaining item, annotation removed
+- [10-hearts] — [Fall 26 > javaProgramming > Week 10] marked complete; Wk10 Checkpoint, Mod4Lab1, Mod4Lab2, and Mod4Lab3 completed throughout the day, closing out the week; annotation removed
+
+### Removed
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 10] pruned — complete and logged, per the per-course delayed-sweep pruning policy
 
 ---
 
