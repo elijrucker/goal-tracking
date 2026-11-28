@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-11-28] — javaProgramming Week 10 Checkpoint completed
+## [2026-11-28] — javaProgramming Week 10 completed
 
 ### Notes
 
@@ -17,6 +17,7 @@ Format: [YYYY-MM-DD] — Description of change
 - [10-hearts] — [Fall 26 > javaProgramming > Week 10] Wk10 Checkpoint completed and dropped from the annotation (Mod4Lab1, Mod4Lab2, Mod4Lab3 remaining)
 - [10-hearts] — [Fall 26 > javaProgramming > Week 10] Mod4Lab1 completed and dropped from the annotation (Mod4Lab2, Mod4Lab3 remaining)
 - [10-hearts] — [Fall 26 > javaProgramming > Week 10] Mod4Lab2 completed and dropped from the annotation (Mod4Lab3 remaining)
+- [10-hearts] — [Fall 26 > javaProgramming > Week 10] marked complete; Mod4Lab3 closed out the last remaining item, annotation removed
 
 ---
 
