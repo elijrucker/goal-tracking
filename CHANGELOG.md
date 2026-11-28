@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-11-28] — javaProgramming Week 10 video progress
+
+### Notes
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 10] Viewed the video material; no status or annotation change
+
+---
+
 ## [2026-11-27] — advancedJavaScript Week 10 Quiz8 and Week 11 Quiz9 completed
 
 ### Notes
