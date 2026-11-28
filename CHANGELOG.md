@@ -5,12 +5,16 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-11-28] — javaProgramming Week 10 video progress
+## [2026-11-28] — javaProgramming Week 10 Checkpoint completed
 
 ### Notes
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 10] Viewed the video material; no status or annotation change
 - [10-hearts] — [Fall 26 > javaProgramming > Week 11] Watched all core videos; postponed the Mod4Assignment1-specific video until the remaining Week 10/11 lab and checkpoint material is worked through; no annotation change
+
+### Completed
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 10] Wk10 Checkpoint completed and dropped from the annotation (Mod4Lab1, Mod4Lab2, Mod4Lab3 remaining)
 
 ---
 
