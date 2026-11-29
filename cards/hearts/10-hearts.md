@@ -54,7 +54,6 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 - [/] **technicalReporting** (2026-08-31–2026-12-18)
   - **Deliverables:**
-    - [x] Week 13
 
 - [/] **javaProgramming** (2026-08-31–2026-12-18)
   - **Deliverables:**
