@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-11-29] — technicalReporting Week 13 completed
+
+### Completed
+
+- [10-hearts] — [Fall 26 > technicalReporting > Week 13] marked complete; 5.6 (Proposal Check-up) closed out the last remaining item, annotation removed
+
+---
+
 ## [2026-11-28] — javaProgramming Week 10 completed
 
 ### Notes
