@@ -11,6 +11,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 - [10-hearts] — [Fall 26 > technicalReporting > Week 13] marked complete; 5.6 (Proposal Check-up) closed out the last remaining item, annotation removed
 - [10-hearts] — [Fall 26 > advancedJavaScript > Week 10] marked complete; Lab8 closed out the last remaining item, annotation removed
+- [10-hearts] — [Fall 26 > advancedJavaScript > Week 11] Lab9 completed and dropped from the annotation (Project3 remaining)
 
 ### Removed
 
