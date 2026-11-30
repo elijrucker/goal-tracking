@@ -22,6 +22,10 @@ Format: [YYYY-MM-DD] — Description of change
 
 - [10-hearts] — [Fall 26 > advancedJavaScript > Week 11] Started Project3; no status or annotation change
 
+### Added
+
+- [10-hearts] — [Fall 26 > advancedJavaScript, technicalReporting, javaProgramming, phpWebMySQL] Week 14 placeholder added to all four courses
+
 ---
 
 ## [2026-11-28] — javaProgramming Week 10 completed
