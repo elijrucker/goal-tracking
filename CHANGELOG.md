@@ -18,6 +18,10 @@ Format: [YYYY-MM-DD] — Description of change
 - [10-hearts] — [Fall 26 > technicalReporting > Week 13] pruned — complete and logged, per the per-course delayed-sweep pruning policy
 - [10-hearts] — [Fall 26 > advancedJavaScript > Week 10] pruned — complete and logged, per the per-course delayed-sweep pruning policy
 
+### Notes
+
+- [10-hearts] — [Fall 26 > advancedJavaScript > Week 11] Started Project3; still in progress, no status or annotation change
+
 ---
 
 ## [2026-11-28] — javaProgramming Week 10 completed
