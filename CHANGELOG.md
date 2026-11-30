@@ -20,7 +20,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ### Notes
 
-- [10-hearts] — [Fall 26 > advancedJavaScript > Week 11] Started Project3; still in progress, no status or annotation change
+- [10-hearts] — [Fall 26 > advancedJavaScript > Week 11] Started Project3; no status or annotation change
 
 ---
 
