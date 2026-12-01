@@ -61,8 +61,10 @@ Complete the Associate's degree currently in progress. Expected completion withi
   - **Deliverables:**
     - [/] Week 11 (Challenge, Mod4Lab4, Mod4Assignment1, Week11 Checkpoint)(due 2026-11-30)
     - [/] Week 12 (Challenge, Project3 Live Code Review (Scheduled 2026-12-08 @ 10AM), Mod4Lab5, Mod4Lab6, Mod4Lab7, Mod4Assignment2, Week12 Checkpoint)(due 2026-12-03)
-    - [ ] Week 13 (Mod5Lab1, Mod5Lab2, Mod5Assignment2 Week13 Checkpoint, Project4)(due 2026-12-08)
-    - [ ] Week 14 (...)
+    - [ ] Week 13 (Mod5Lab1, Mod5Lab2, Mod5Assignment2 Week13 Checkpoint, Project4, Project4 Code Review *(recorded))(due 2026-12-08)
+    - [ ] Week 14 (Mod5Lab3, Mod5Lab4, Mod5Lab5, Week14 Checkpoint)
+    - [ ] Week 15 (Final Timed Checkpoint (available 2026-12-07 - 2026-12-13))
+    - [ ] Week 16 (Project 5 (due before 2026-12-14 9AM))
   - **Learning Material:**
     - [/] Pluralsight Java path (2026-11-10: Code Lab, Guided: Searching and Sorting in a Java Book Catalog App)
 
