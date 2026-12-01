@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-01] — javaProgramming Week 12 Project3 Live Code Review scheduled; remaining deliverables added for all four courses
+## [2026-12-01] — javaProgramming Week 11 Week11 Checkpoint completed; Project3 Live Code Review scheduled; remaining deliverables added for all four courses
 
 ### Changed
 
@@ -17,6 +17,10 @@ Format: [YYYY-MM-DD] — Description of change
 - [10-hearts] — [Fall 26 > technicalReporting > Week 14, Week 15] annotations added (Week 14: 5.7, 5.8 (due 2026-12-02); Week 15: 5.9 (due 2026-12-08), 5.10 (due 2026-12-11) — final deliverables); nothing due in Week 16, so no Week 16 row added
 - [10-hearts] — [Fall 26 > javaProgramming > Week 13, Week 14, Week 15, Week 16] remaining deliverables added (Week 13: Project4 Code Review added; Week 14: Mod5Lab3, Mod5Lab4, Mod5Lab5, Week14 Checkpoint; Week 15: Final Timed Checkpoint (available 2026-12-07–2026-12-13); Week 16: Project5 (due before 2026-12-14 9AM))
 - [10-hearts] — [Fall 26 > phpWebMySQL > Week 14, Week 15, Week 16] remaining deliverables added (Week 13 is the final lab; Week 14: n/a; Week 15: Final Exam (available 2026-12-07–2026-12-11); Week 16: Project4 (due 2026-12-16))
+
+### Completed
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 11] Week11 Checkpoint completed and dropped from the annotation (Challenge, Mod4Lab4, Mod4Assignment1 remaining)
 
 ---
 
