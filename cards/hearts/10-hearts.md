@@ -59,7 +59,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 - [/] **javaProgramming** (2026-08-31–2026-12-18)
   - **Deliverables:**
-    - [/] Week 11 (Challenge, Mod4Lab4, Mod4Assignment1)(due 2026-11-30)
+    - [/] Week 11 (Challenge, Mod4Assignment1)(due 2026-11-30)
     - [/] Week 12 (Challenge, Project3 Live Code Review (Scheduled 2026-12-08 @ 10AM), Mod4Lab5, Mod4Lab6, Mod4Lab7, Mod4Assignment2, Week12 Checkpoint)(due 2026-12-03)
     - [ ] Week 13 (Mod5Lab1, Mod5Lab2, Mod5Assignment2 Week13 Checkpoint, Project4, Project4 Code Review *(recorded))(due 2026-12-08)
     - [ ] Week 14 (Mod5Lab3, Mod5Lab4, Mod5Lab5, Week14 Checkpoint)
