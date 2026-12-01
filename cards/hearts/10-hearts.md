@@ -49,11 +49,13 @@ Complete the Associate's degree currently in progress. Expected completion withi
   - **Deliverables:**
     - [ ] Week 12 (Quiz10, Lab10)
     - [ ] Week 13 (Lab11)
-    - [ ] Week 14 (...)
+    - [ ] Week 14 (Begin Project4)
+    - [ ] Week 15/16 (Project4 (due 2026-12-18), Final Exam (due 2026-12-18))
 
 - [/] **technicalReporting** (2026-08-31–2026-12-18)
   - **Deliverables:**
-    - [ ] Week 14 (...)
+    - [ ] Week 14 (5.7, 5.8 (due 2026-12-02))
+    - [ ] Week 15 (5.9 (due 2026-12-08), 5.10 (due 2026-12-11)) (final deliverables)
 
 - [/] **javaProgramming** (2026-08-31–2026-12-18)
   - **Deliverables:**

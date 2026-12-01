@@ -5,11 +5,16 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-01] — javaProgramming Week 12 Project3 Live Code Review scheduled
+## [2026-12-01] — javaProgramming Week 12 Project3 Live Code Review scheduled; advancedJavaScript and technicalReporting remaining deliverables added
 
 ### Changed
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 12] annotation updated — Project3 Live Code Review scheduled with instructor (2026-12-08 @ 10AM)
+
+### Added
+
+- [10-hearts] — [Fall 26 > advancedJavaScript > Week 14] annotation added (Begin Project4); Week 15 and Week 16 merged into a single Week 15/16 row (Project4, Final Exam — both due 2026-12-18), since Week 16 is a dedicated work week sharing the same deliverables as Week 15
+- [10-hearts] — [Fall 26 > technicalReporting > Week 14, Week 15] annotations added (Week 14: 5.7, 5.8 (due 2026-12-02); Week 15: 5.9 (due 2026-12-08), 5.10 (due 2026-12-11) — final deliverables); nothing due in Week 16, so no Week 16 row added
 
 ---
 
