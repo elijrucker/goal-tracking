@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-01] — javaProgramming Week 12 Project3 Live Code Review scheduled
+
+### Changed
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 12] annotation updated — Project3 Live Code Review scheduled with instructor (2026-12-08 @ 10AM)
+
+---
+
 ## [2026-11-30] — advancedJavaScript Week 11 completed
 
 ### Completed
