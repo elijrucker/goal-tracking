@@ -47,7 +47,6 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 - [/] **advancedJavaScript** (2026-08-31–2026-12-18)
   - **Deliverables:**
-    - [x] Week 11
     - [ ] Week 12 (Quiz10, Lab10)
     - [ ] Week 13 (Lab11)
     - [ ] Week 14 (...)

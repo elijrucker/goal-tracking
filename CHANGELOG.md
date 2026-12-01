@@ -11,6 +11,10 @@ Format: [YYYY-MM-DD] — Description of change
 
 - [10-hearts] — [Fall 26 > advancedJavaScript > Week 11] marked complete; Project3 closed out the last remaining item, annotation removed
 
+### Removed
+
+- [10-hearts] — [Fall 26 > advancedJavaScript > Week 11] pruned — complete and logged, per the per-course delayed-sweep pruning policy
+
 ---
 
 ## [2026-11-29] — technicalReporting Week 13 completed; advancedJavaScript Week 10 completed
