@@ -32,8 +32,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ### Completed
 
-- [10-hearts] — [Fall 26 > javaProgramming > Week 11] Week11 Checkpoint completed and dropped from the annotation (Challenge, Mod4Lab4, Mod4Assignment1 remaining)
-- [10-hearts] — [Fall 26 > javaProgramming > Week 11] Mod4Lab4 completed and dropped from the annotation (Challenge, Mod4Assignment1 remaining)
+- [10-hearts] — [Fall 26 > javaProgramming > Week 11] Week11 Checkpoint and Mod4Lab4 completed and dropped from the annotation (Challenge, Mod4Assignment1 remaining)
 
 ---
 
