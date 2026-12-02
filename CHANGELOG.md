@@ -5,11 +5,15 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-02] — javaProgramming Week 11 Mod4Assignment1 completed
+## [2026-12-02] — javaProgramming Week 11 Mod4Assignment1 completed; Challenge annotation refined
 
 ### Completed
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 11] Mod4Assignment1 completed and dropped from the annotation (Challenge remaining)
+
+### Changed
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 11] annotation refined — Challenge specified as Unit Testing Challenge
 
 ---
 
