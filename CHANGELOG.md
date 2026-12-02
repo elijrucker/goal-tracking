@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-02] — javaProgramming Week 11 Mod4Assignment1 completed
+
+### Completed
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 11] Mod4Assignment1 completed and dropped from the annotation (Challenge remaining)
+
+---
+
 ## [2026-12-01] — javaProgramming Week 11 Week11 Checkpoint and Mod4Lab4 completed; Project3 Live Code Review scheduled; remaining deliverables added for all four courses
 
 ### Changed
