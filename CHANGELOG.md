@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-05] — technicalReporting Week 14 (5.7) confirmed not required
+
+### Changed
+
+- [10-hearts] — [Fall 26 > technicalReporting > Week 14] annotation updated — 5.7 removed, confirmed not required this semester (5.8 remaining)
+
+---
+
 ## [2026-12-02] — javaProgramming Week 11 Mod4Assignment1 completed; Challenge annotation refined
 
 ### Completed
