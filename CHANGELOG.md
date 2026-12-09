@@ -26,6 +26,8 @@ Format: [YYYY-MM-DD] — Description of change
 - [10-hearts] — [Fall 26 > javaProgramming > Week 14] due date added (due 2026-12-12)
 - [10-hearts] — [Fall 26 > javaProgramming > Week 15] due date added (due 2026-12-13)
 - [10-hearts] — [Fall 26 > advancedJavaScript > Week 13] due date added (due 2026-12-11)
+- [10-hearts] — [Fall 26 > javaProgramming > Week 16] due date/time annotation reformatted to match the standard (item)(due date) pattern — (due 2026-12-14 9AM)
+- [10-hearts] — [Fall 26 > phpWebMySQL > Week 12, Week 16] due date annotations reformatted to match the standard (item)(due date) pattern — Week 12 split into (Wk12 Lab), (Project3)(due 2026-11-20) to preserve that only Project3 carries that date; Week 16 reformatted to (Project4)(due 2026-12-16)
 
 ### Completed
 

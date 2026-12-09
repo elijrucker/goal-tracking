@@ -61,13 +61,13 @@ Complete the Associate's degree currently in progress. Expected completion withi
     - [ ] Week 13 (Mod5Lab1, Mod5Lab2, Mod5Assignment2 Week13 Checkpoint)(due 2026-12-10), (Project4, Project4 Code Review *(recorded))(due 2026-12-11)
     - [ ] Week 14 (Mod5Lab3, Mod5Lab4, Mod5Lab5, Week14 Checkpoint)(due 2026-12-12)
     - [ ] Week 15 (Challenge, Unit Testing Challenge, Final Timed Checkpoint (available 2026-12-07 - 2026-12-13))(due 2026-12-13)
-    - [ ] Week 16 (Project5 (due before 2026-12-14 9AM))
+    - [ ] Week 16 (Project5)(due 2026-12-14 9AM)
 
 - [/] **phpWebMySQL**
   - **Deliverables:**
-    - [/] Week 12 (Wk12 Lab, Project3 (due 2026-11-20))
+    - [/] Week 12 (Wk12 Lab), (Project3)(due 2026-11-20)
     - [ ] Week 15 (Final Exam (available 2026-12-07 - 2026-12-11))
-    - [ ] Week 16 (Project4 (due 2026-12-16))
+    - [ ] Week 16 (Project4)(due 2026-12-16)
   - **Optional/Practice:**
     - [ ] Week 10 (Wk10 Lab)
     - [ ] Week 11 (Wk11 Lab)
