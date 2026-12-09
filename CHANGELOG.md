@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-08] — phpWebMySQL Week 14 pruned; Weeks 10, 11, 13 relocated to Optional/Practice; javaProgramming Learning Material removed; Week 11 completed; Project3 Live Code Review completed; syntax conformity fixes
+## [2026-12-08] — javaProgramming Week 11 and Project3 Live Code Review completed; phpWebMySQL Week 14 pruned; course structure cleanup; due dates and syntax conformity updated across all four courses
 
 ### Removed
 
@@ -16,24 +16,23 @@ Format: [YYYY-MM-DD] — Description of change
 
 ### Changed
 
-- [10-hearts] — [Fall 26 > phpWebMySQL] new "Optional/Practice:" group added; Week 10, Week 11, and Week 13 (Wk10/Wk11/Wk13 Labs) relocated there from Deliverables — practice-only, not required to pass the course, and no longer the Week 15 focus (Project3, Final Exam, Project4)
-- [10-hearts] — [Fall 26 > javaProgramming > Week 15] annotation updated — Unit Testing Challenge relocated here from Week 11, due before the end of the semester but not tied to a specific week
-- [10-hearts] — [Fall 26 > advancedJavaScript > Week 15/16, technicalReporting > Week 15, javaProgramming > Week 16] syntax conformity fixes — Week 15/16 due date moved outside the parenthetical to apply once to both items; "(final deliverables)" trailer removed as redundant; "Project 5" corrected to "Project5" to match Project3/Project4 naming
+- [10-hearts] — [Fall 26 > phpWebMySQL] "Optional/Practice:" group added; Weeks 10, 11, and 13 (labs) relocated there from Deliverables — practice-only, not required to pass the course
+- [10-hearts] — [Fall 26 > javaProgramming > Week 15] Unit Testing Challenge relocated here from Week 11 — due before semester end, not tied to a specific week
+- [10-hearts] — [Fall 26 > advancedJavaScript > Week 15/16, technicalReporting > Week 15, javaProgramming > Week 16] syntax conformity fixes — due date de-duplicated, redundant trailer removed, "Project 5" corrected to "Project5"
 - [10-hearts] — [Fall 26 > javaProgramming > Week 12, Week 15] Challenge relocated from Week 12 to Week 15
-- [10-hearts] — [Fall 26 > advancedJavaScript, technicalReporting, javaProgramming, phpWebMySQL] course date ranges removed from each course header — served a planning purpose mid-semester, now text clutter this close to semester end
+- [10-hearts] — [Fall 26 > advancedJavaScript, technicalReporting, javaProgramming, phpWebMySQL] course date ranges removed from each header — no longer needed this close to semester end
 - [10-hearts] — [Fall 26 > javaProgramming > Week 12, advancedJavaScript > Week 12] due date updated/added (due 2026-12-09) — personal due date plan revised per instructor request
-- [10-hearts] — [Fall 26 > javaProgramming > Week 13] annotation split into two due-dated groups — (Mod5Lab1, Mod5Lab2, Mod5Assignment2 Week13 Checkpoint)(due 2026-12-10), (Project4, Project4 Code Review *(recorded))(due 2026-12-11) — tracked separately now that the two groups carry different due dates
+- [10-hearts] — [Fall 26 > javaProgramming > Week 13] annotation split into two due-dated groups — (Mod5Lab1, Mod5Lab2, Mod5Assignment2 Week13 Checkpoint)(due 2026-12-10), (Project4, Project4 Code Review *(recorded))(due 2026-12-11)
 - [10-hearts] — [Fall 26 > javaProgramming > Week 14] due date added (due 2026-12-12)
 - [10-hearts] — [Fall 26 > javaProgramming > Week 15] due date added (due 2026-12-13)
 - [10-hearts] — [Fall 26 > advancedJavaScript > Week 13] due date added (due 2026-12-11)
-- [10-hearts] — [Fall 26 > javaProgramming > Week 16] due date/time annotation reformatted to match the standard (item)(due date) pattern — (due 2026-12-14 9AM)
-- [10-hearts] — [Fall 26 > phpWebMySQL > Week 12, Week 16] due date annotations reformatted to match the standard (item)(due date) pattern — Week 12 split into (Wk12 Lab), (Project3)(due 2026-11-20) to preserve that only Project3 carries that date; Week 16 reformatted to (Project4)(due 2026-12-16)
-- [10-hearts] — [Fall 26 > phpWebMySQL > Week 12] Wk12 Lab relocated from Deliverables to a new Week 12 entry under Optional/Practice; Week 12 under Deliverables now holds only (Project3)(due 2026-11-20)
+- [10-hearts] — [Fall 26 > javaProgramming > Week 16] due date/time annotation reformatted to the standard (item)(due date) pattern — (due 2026-12-14 9AM)
+- [10-hearts] — [Fall 26 > phpWebMySQL > Week 12, Week 16] Week 16 reformatted to (Project4)(due 2026-12-16); Week 12's Wk12 Lab relocated to Optional/Practice (new Week 12 entry), leaving Deliverables' Week 12 with only (Project3)(due 2026-11-20)
 
 ### Completed
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 11] marked complete; Unit Testing Challenge relocated out, annotation removed
-- [10-hearts] — [Fall 26 > javaProgramming > Week 12] Project3 Live Code Review completed and dropped from the annotation (Challenge, Mod4Lab5, Mod4Lab6, Mod4Lab7, Mod4Assignment2, Week12 Checkpoint remaining)
+- [10-hearts] — [Fall 26 > javaProgramming > Week 12] Project3 Live Code Review completed and dropped from the annotation (Mod4Lab5, Mod4Lab6, Mod4Lab7, Mod4Assignment2, Week12 Checkpoint remaining)
 - Note: instructor confirmed a Project5 Code Review will not be required, due to performance on today's Project3 Live Code Review — no Week 16 annotation change needed, as no Code Review was referenced there
 
 ---
