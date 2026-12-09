@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-08] — phpWebMySQL Week 14 pruned; Weeks 10, 11, 13 relocated to Optional/Practice; javaProgramming Learning Material removed
+## [2026-12-08] — phpWebMySQL Week 14 pruned; Weeks 10, 11, 13 relocated to Optional/Practice; javaProgramming Learning Material removed; Week 11 completed
 
 ### Removed
 
@@ -15,6 +15,11 @@ Format: [YYYY-MM-DD] — Description of change
 ### Changed
 
 - [10-hearts] — [Fall 26 > phpWebMySQL] new "Optional/Practice:" group added; Week 10, Week 11, and Week 13 (Wk10/Wk11/Wk13 Labs) relocated there from Deliverables — practice-only, not required to pass the course, and no longer the Week 15 focus (Project3, Final Exam, Project4)
+- [10-hearts] — [Fall 26 > javaProgramming > Week 15] annotation updated — Unit Testing Challenge relocated here from Week 11, due before the end of the semester but not tied to a specific week
+
+### Completed
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 11] marked complete; Unit Testing Challenge relocated out, annotation removed
 
 ---
 
