@@ -5,11 +5,15 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-08] — phpWebMySQL Week 14 pruned
+## [2026-12-08] — phpWebMySQL Week 14 pruned; Weeks 10, 11, 13 relocated to Optional/Practice
 
 ### Removed
 
 - [10-hearts] — [Fall 26 > phpWebMySQL > Week 14] pruned — week has passed with no deliverable (n/a)
+
+### Changed
+
+- [10-hearts] — [Fall 26 > phpWebMySQL] new "Optional/Practice:" group added; Week 10, Week 11, and Week 13 (Wk10/Wk11/Wk13 Labs) relocated there from Deliverables — practice-only, not required to pass the course, and no longer the Week 15 focus (Project3, Final Exam, Project4)
 
 ---
 

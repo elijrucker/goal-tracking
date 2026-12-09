@@ -69,12 +69,13 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 - [/] **phpWebMySQL** (2026-08-31–2026-12-18)
   - **Deliverables:**
-    - [ ] Week 10 (Wk10 Lab)
-    - [ ] Week 11 (Wk11 Lab)
     - [/] Week 12 (Wk12 Lab, Project3 (due 2026-11-20))
-    - [ ] Week 13 (Wk13 Lab)
     - [ ] Week 15 (Final Exam (available 2026-12-07 - 2026-12-11))
     - [ ] Week 16 (Project4 (due 2026-12-16))
+  - **Optional/Practice:**
+    - [ ] Week 10 (Wk10 Lab)
+    - [ ] Week 11 (Wk11 Lab)
+    - [ ] Week 13 (Wk13 Lab)
 
 
 ---
