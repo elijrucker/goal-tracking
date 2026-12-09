@@ -12,6 +12,7 @@ Format: [YYYY-MM-DD] — Description of change
 - [10-hearts] — [Fall 26 > phpWebMySQL > Week 14] pruned — week has passed with no deliverable (n/a)
 - [10-hearts] — [Fall 26 > javaProgramming] "Learning Material:" group removed (Pluralsight Java path subtask) — Deliverables are the sole focal point for the remainder of the semester
 - [10-hearts] — [Fall 26 > javaProgramming > Week 11] pruned — complete and logged, per the per-course delayed-sweep pruning policy
+- [10-hearts] — [Fall 26 > advancedJavaScript > Week 14] removed — served only as a marker to begin Project4, no deliverable of its own
 
 ### Changed
 
@@ -24,6 +25,7 @@ Format: [YYYY-MM-DD] — Description of change
 - [10-hearts] — [Fall 26 > javaProgramming > Week 13] annotation split into two due-dated groups — (Mod5Lab1, Mod5Lab2, Mod5Assignment2 Week13 Checkpoint)(due 2026-12-10), (Project4, Project4 Code Review *(recorded))(due 2026-12-11) — tracked separately now that the two groups carry different due dates
 - [10-hearts] — [Fall 26 > javaProgramming > Week 14] due date added (due 2026-12-12)
 - [10-hearts] — [Fall 26 > javaProgramming > Week 15] due date added (due 2026-12-13)
+- [10-hearts] — [Fall 26 > advancedJavaScript > Week 13] due date added (due 2026-12-11)
 
 ### Completed
 
