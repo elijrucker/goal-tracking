@@ -22,6 +22,7 @@ Format: [YYYY-MM-DD] — Description of change
 - [10-hearts] — [Fall 26 > advancedJavaScript, technicalReporting, javaProgramming, phpWebMySQL] course date ranges removed from each course header — served a planning purpose mid-semester, now text clutter this close to semester end
 - [10-hearts] — [Fall 26 > javaProgramming > Week 12, advancedJavaScript > Week 12] due date updated/added (due 2026-12-09) — personal due date plan revised per instructor request
 - [10-hearts] — [Fall 26 > javaProgramming > Week 13] annotation split into two due-dated groups — (Mod5Lab1, Mod5Lab2, Mod5Assignment2 Week13 Checkpoint)(due 2026-12-10), (Project4, Project4 Code Review *(recorded))(due 2026-12-11) — tracked separately now that the two groups carry different due dates
+- [10-hearts] — [Fall 26 > javaProgramming > Week 14] due date added (due 2026-12-12)
 
 ### Completed
 
