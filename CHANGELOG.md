@@ -5,11 +5,12 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-08] — phpWebMySQL Week 14 pruned; Weeks 10, 11, 13 relocated to Optional/Practice
+## [2026-12-08] — phpWebMySQL Week 14 pruned; Weeks 10, 11, 13 relocated to Optional/Practice; javaProgramming Learning Material removed
 
 ### Removed
 
 - [10-hearts] — [Fall 26 > phpWebMySQL > Week 14] pruned — week has passed with no deliverable (n/a)
+- [10-hearts] — [Fall 26 > javaProgramming] "Learning Material:" group removed (Pluralsight Java path subtask) — Deliverables are the sole focal point for the remainder of the semester
 
 ### Changed
 

@@ -64,8 +64,6 @@ Complete the Associate's degree currently in progress. Expected completion withi
     - [ ] Week 14 (Mod5Lab3, Mod5Lab4, Mod5Lab5, Week14 Checkpoint)
     - [ ] Week 15 (Final Timed Checkpoint (available 2026-12-07 - 2026-12-13))
     - [ ] Week 16 (Project 5 (due before 2026-12-14 9AM))
-  - **Learning Material:**
-    - [/] Pluralsight Java path (2026-11-10: Code Lab, Guided: Searching and Sorting in a Java Book Catalog App)
 
 - [/] **phpWebMySQL** (2026-08-31–2026-12-18)
   - **Deliverables:**
