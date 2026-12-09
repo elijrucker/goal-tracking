@@ -11,6 +11,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 - [10-hearts] — [Fall 26 > phpWebMySQL > Week 14] pruned — week has passed with no deliverable (n/a)
 - [10-hearts] — [Fall 26 > javaProgramming] "Learning Material:" group removed (Pluralsight Java path subtask) — Deliverables are the sole focal point for the remainder of the semester
+- [10-hearts] — [Fall 26 > javaProgramming > Week 11] pruned — complete and logged, per the per-course delayed-sweep pruning policy
 
 ### Changed
 
