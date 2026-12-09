@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-09] — javaProgramming Week 12 video material viewed
+
+### Notes
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 12] Viewed all video material; no status or annotation change
+
+---
+
 ## [2026-12-08] — javaProgramming Week 11 and Project3 Live Code Review completed; phpWebMySQL Week 14 pruned; course structure cleanup; due dates and syntax conformity updated across all four courses
 
 ### Removed
