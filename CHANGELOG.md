@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-08] — phpWebMySQL Week 14 pruned
+
+### Removed
+
+- [10-hearts] — [Fall 26 > phpWebMySQL > Week 14] pruned — week has passed with no deliverable (n/a)
+
+---
+
 ## [2026-12-07] — technicalReporting Week 14 completed
 
 ### Completed
