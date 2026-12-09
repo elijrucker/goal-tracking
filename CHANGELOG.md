@@ -11,6 +11,10 @@ Format: [YYYY-MM-DD] — Description of change
 
 - [10-hearts] — [Fall 26 > technicalReporting > Week 14] marked complete; 5.8 submitted, closing out the last remaining item, annotation removed
 
+### Removed
+
+- [10-hearts] — [Fall 26 > technicalReporting > Week 14] pruned — complete and logged, per the per-course delayed-sweep pruning policy
+
 ---
 
 ## [2026-12-05] — technicalReporting Week 14 (5.7) confirmed not required
