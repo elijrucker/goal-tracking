@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-08] — phpWebMySQL Week 14 pruned; Weeks 10, 11, 13 relocated to Optional/Practice; javaProgramming Learning Material removed; Week 11 completed
+## [2026-12-08] — phpWebMySQL Week 14 pruned; Weeks 10, 11, 13 relocated to Optional/Practice; javaProgramming Learning Material removed; Week 11 completed; Project3 Live Code Review completed
 
 ### Removed
 
@@ -21,6 +21,8 @@ Format: [YYYY-MM-DD] — Description of change
 ### Completed
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 11] marked complete; Unit Testing Challenge relocated out, annotation removed
+- [10-hearts] — [Fall 26 > javaProgramming > Week 12] Project3 Live Code Review completed and dropped from the annotation (Challenge, Mod4Lab5, Mod4Lab6, Mod4Lab7, Mod4Assignment2, Week12 Checkpoint remaining)
+- Note: instructor confirmed a Project5 Code Review will not be required, due to performance on today's Project3 Live Code Review — no Week 16 annotation change needed, as no Code Review was referenced there
 
 ---
 
