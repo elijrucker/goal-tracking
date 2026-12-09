@@ -19,6 +19,7 @@ Format: [YYYY-MM-DD] — Description of change
 - [10-hearts] — [Fall 26 > javaProgramming > Week 15] annotation updated — Unit Testing Challenge relocated here from Week 11, due before the end of the semester but not tied to a specific week
 - [10-hearts] — [Fall 26 > advancedJavaScript > Week 15/16, technicalReporting > Week 15, javaProgramming > Week 16] syntax conformity fixes — Week 15/16 due date moved outside the parenthetical to apply once to both items; "(final deliverables)" trailer removed as redundant; "Project 5" corrected to "Project5" to match Project3/Project4 naming
 - [10-hearts] — [Fall 26 > javaProgramming > Week 12, Week 15] Challenge relocated from Week 12 to Week 15
+- [10-hearts] — [Fall 26 > advancedJavaScript, technicalReporting, javaProgramming, phpWebMySQL] course date ranges removed from each course header — served a planning purpose mid-semester, now text clutter this close to semester end
 
 ### Completed
 

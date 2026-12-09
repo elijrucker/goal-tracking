@@ -45,18 +45,18 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 **Fall 26**
 
-- [/] **advancedJavaScript** (2026-08-31–2026-12-18)
+- [/] **advancedJavaScript**
   - **Deliverables:**
     - [ ] Week 12 (Quiz10, Lab10)
     - [ ] Week 13 (Lab11)
     - [ ] Week 14 (Begin Project4)
     - [ ] Week 15/16 (Project4, Final Exam) (due 2026-12-18)
 
-- [/] **technicalReporting** (2026-08-31–2026-12-18)
+- [/] **technicalReporting**
   - **Deliverables:**
     - [ ] Week 15 (5.9 (due 2026-12-08), 5.10 (due 2026-12-11))
 
-- [/] **javaProgramming** (2026-08-31–2026-12-18)
+- [/] **javaProgramming**
   - **Deliverables:**
     - [/] Week 12 (Mod4Lab5, Mod4Lab6, Mod4Lab7, Mod4Assignment2, Week12 Checkpoint)(due 2026-12-03)
     - [ ] Week 13 (Mod5Lab1, Mod5Lab2, Mod5Assignment2 Week13 Checkpoint, Project4, Project4 Code Review *(recorded))(due 2026-12-08)
@@ -64,7 +64,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
     - [ ] Week 15 (Challenge, Unit Testing Challenge, Final Timed Checkpoint (available 2026-12-07 - 2026-12-13))
     - [ ] Week 16 (Project5 (due before 2026-12-14 9AM))
 
-- [/] **phpWebMySQL** (2026-08-31–2026-12-18)
+- [/] **phpWebMySQL**
   - **Deliverables:**
     - [/] Week 12 (Wk12 Lab, Project3 (due 2026-11-20))
     - [ ] Week 15 (Final Exam (available 2026-12-07 - 2026-12-11))
