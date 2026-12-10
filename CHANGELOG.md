@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-10] — javaProgramming Week 12 completed
+## [2026-12-10] — javaProgramming Week 12 completed; technicalReporting Week 15 and javaProgramming Week 13 marked in progress
 
 ### Completed
 
@@ -15,6 +15,10 @@ Format: [YYYY-MM-DD] — Description of change
 ### Removed
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 12] pruned — complete and logged, per the per-course delayed-sweep pruning policy
+
+### Changed
+
+- [10-hearts] — [Fall 26 > technicalReporting > Week 15, javaProgramming > Week 13] marked in progress
 
 ---
 
