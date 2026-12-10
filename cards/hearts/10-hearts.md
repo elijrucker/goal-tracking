@@ -47,8 +47,8 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 - [/] **advancedJavaScript**
   - **Deliverables:**
-    - [ ] Week 12 (Quiz10, Lab10)(due 2026-12-09)
-    - [ ] Week 13 (Lab11)(due 2026-12-11)
+    - [ ] Week 12 (Quiz10, Lab10)(due 2026-12-15)
+    - [ ] Week 13 (Lab11)(due 2026-12-16)
     - [ ] Week 15/16 (Project4, Final Exam)(due 2026-12-18)
 
 - [/] **technicalReporting**
@@ -64,8 +64,8 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 - [/] **phpWebMySQL**
   - **Deliverables:**
-    - [/] Week 12 (Project3)(due 2026-11-20)
-    - [ ] Week 15 (Final Exam (available 2026-12-07 - 2026-12-11))
+    - [/] Week 12 (Project3)(due 2026-12-11)
+    - [ ] Week 15 (Final Exam (available 2026-12-07 - 2026-12-11))(due 2026-12-11)
     - [ ] Week 16 (Project4)(due 2026-12-16)
   - **Optional/Practice:**
     - [ ] Week 10 (Wk10 Lab)

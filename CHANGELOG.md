@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-10] — javaProgramming Week 12 completed; technicalReporting Week 15 and javaProgramming Week 13 marked in progress
+## [2026-12-10] — javaProgramming Week 12 completed; technicalReporting Week 15 and javaProgramming Week 13 marked in progress; due dates reviewed across all four courses
 
 ### Completed
 
@@ -19,6 +19,9 @@ Format: [YYYY-MM-DD] — Description of change
 ### Changed
 
 - [10-hearts] — [Fall 26 > technicalReporting > Week 15, javaProgramming > Week 13] marked in progress
+- [10-hearts] — [Fall 26 > phpWebMySQL > Week 12] due date corrected (due 2026-12-11) — stale date from before Project3's rescheduling
+- [10-hearts] — [Fall 26 > phpWebMySQL > Week 15] due date added (due 2026-12-11)
+- [10-hearts] — [Fall 26 > advancedJavaScript > Week 12, Week 13] due dates updated (due 2026-12-15, due 2026-12-16) — pushed out, not due until next week
 
 ---
 
