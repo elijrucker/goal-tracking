@@ -23,6 +23,10 @@ Format: [YYYY-MM-DD] — Description of change
 - [10-hearts] — [Fall 26 > phpWebMySQL > Week 15] due date added (due 2026-12-11)
 - [10-hearts] — [Fall 26 > advancedJavaScript > Week 12, Week 13] due dates updated (due 2026-12-15, due 2026-12-16) — pushed out, not due until next week
 
+### Added
+
+- [10-hearts] — [Fall 26 > technicalReporting] Week 16 added (6.1)(due 2026-12-15)
+
 ---
 
 ## [2026-12-09] — javaProgramming Week 12 Mod4Lab5, Mod4Lab6, and Mod4Lab7 completed; video material viewed
