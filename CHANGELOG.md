@@ -27,8 +27,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ### Completed
 
-- [10-hearts] — [Fall 26 > javaProgramming > Week 12] Mod4Assignment2 completed and dropped from the annotation (Week12 Checkpoint remaining)
-- [10-hearts] — [Fall 26 > javaProgramming > Week 12] Week12 Checkpoint completed; Week 12 marked complete, annotation removed
+- [10-hearts] — [Fall 26 > javaProgramming > Week 12] Mod4Assignment2 and Week12 Checkpoint completed, closing out Week 12
 
 ### Removed
 
@@ -37,9 +36,9 @@ Format: [YYYY-MM-DD] — Description of change
 ### Changed
 
 - [10-hearts] — [Fall 26 > technicalReporting > Week 15, javaProgramming > Week 13] marked in progress
-- [10-hearts] — [Fall 26 > phpWebMySQL > Week 12] due date corrected (due 2026-12-11) — stale date from before Project3's rescheduling
+- [10-hearts] — [Fall 26 > phpWebMySQL > Week 12] due date corrected (due 2026-12-11)
 - [10-hearts] — [Fall 26 > phpWebMySQL > Week 15] due date added (due 2026-12-11)
-- [10-hearts] — [Fall 26 > advancedJavaScript > Week 12, Week 13] due dates updated (due 2026-12-15, due 2026-12-16) — pushed out, not due until next week
+- [10-hearts] — [Fall 26 > advancedJavaScript > Week 12, Week 13] due dates updated (due 2026-12-15, due 2026-12-16)
 
 ### Added
 
