@@ -5,6 +5,22 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-11] — phpWebMySQL retake moved to Spring 27; advPHPandMySQLWeb withdrawn
+
+### Removed
+
+- [10-hearts] — [Fall 26 > phpWebMySQL] removed from Fall 26, full subtask tree (Deliverables, Optional/Practice) dropped — retaking the course in Spring 27 instead
+
+### Added
+
+- [10-hearts] — [Spring 27] phpWebMySQL added (retake; must enroll)
+
+### Changed
+
+- [10-hearts] — [Spring 27 > advPHPandMySQLWeb] withdrawing — requires phpWebMySQL completed first, which is now being retaken in parallel
+
+---
+
 ## [2026-12-10] — javaProgramming Week 12 completed; technicalReporting Week 15 and javaProgramming Week 13 marked in progress; due dates reviewed across all four courses
 
 ### Completed

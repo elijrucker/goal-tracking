@@ -63,25 +63,14 @@ Complete the Associate's degree currently in progress. Expected completion withi
     - [ ] Week 15 (Challenge, Unit Testing Challenge, Final Timed Checkpoint (available 2026-12-07 - 2026-12-13))(due 2026-12-13)
     - [ ] Week 16 (Project5)(due 2026-12-14 9AM)
 
-- [/] **phpWebMySQL**
-  - **Deliverables:**
-    - [/] Week 12 (Project3)(due 2026-12-11)
-    - [ ] Week 15 (Final Exam (available 2026-12-07 - 2026-12-11))(due 2026-12-11)
-    - [ ] Week 16 (Project4)(due 2026-12-16)
-  - **Optional/Practice:**
-    - [ ] Week 10 (Wk10 Lab)
-    - [ ] Week 11 (Wk11 Lab)
-    - [ ] Week 12 (Wk12 Lab)
-    - [ ] Week 13 (Wk13 Lab)
-
-
 ---
 
 **Spring 27**
 
 - [ ] **db_prog** (registered)
 - [ ] **advancedJava** (registered)
-- [ ] **advPHPandMySQLWeb** (registered)
+- [-] **advPHPandMySQLWeb** (withdrawing — requires phpWebMySQL completed first, retaking in parallel)
+- [ ] **phpWebMySQL** (retake; must enroll)
 
 - [/] **Fulfill math elective requirement**
   - **Deliverables:**
@@ -103,6 +92,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 ## Progress Notes
 
+- [2026-12-11] [Fall 26 > phpWebMySQL] Opted to retake the course in Spring 27 rather than complete it this semester — bandwidth across the four parallel Fall 26 courses didn't leave enough room to give it proper attention. Full subtask tree (Deliverables, Optional/Practice) removed from Fall 26 and re-added to Spring 27 (must enroll). advPHPandMySQLWeb (Spring 27, registered) withdrawn in the same move — it requires phpWebMySQL completed first, which is now being retaken in parallel rather than already closed out. See REFLECTIONS.md (2026-12-11) for the cross-cutting load-bandwidth takeaway.
 - [2026-11-19] [phpWebMySQL] Clarified grading structure: the labs referenced in Week 6-11 annotations are practice-only, not graded or otherwise for credit. Project3, referenced in Week 12, is the only deliverable currently outstanding against a grade for the course.
 - [2026-10-28] [javaProgramming > Pluralsight Java path > Maven Fundamentals] Milestone: remote dev environment working end to end for the `hello` quickstart project (maven-fundamentals/hello). VS Code Remote-SSH → Docker Engine on the server → dev container (Ubuntu base, JDK 25 and Maven via dev container features, GitHub CLI), with a named volume (m2-cache) for the Maven cache; Maven Wrapper committed, `./mvnw test` passes. Fixes along the way: replaced the archetype's JUnit 3.8.1 with JUnit 5 (junit-jupiter 5.11.3), set `maven.compiler.release`, rewrote AppTest for JUnit 5. Private GitHub repo created and pushed; SETUP.md documents the full procedure. See REFLECTIONS.md (2026-10-28) for the reusable-workflow takeaway.
 - [2026-10-26] Pluralsight Java path confirmed as the primary self-study track until the first portfolio project is live; its projects are expected to be lightly refactored into portfolio projects. Mostly done during work downtime. Retention habit: 5-minute recap from memory after each module, revisit a week later.

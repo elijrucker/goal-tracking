@@ -40,6 +40,14 @@ dedicated card.
 
 ## Entries
 
+### [2026-12-11] — Four Parallel Courses Exceeded Sustainable Bandwidth, Caught Before Grades Suffered
+
+**Context:** Opted to retake phpWebMySQL in Spring 27 rather than finish it this Fall — the four-course parallel load (advancedJavaScript, technicalReporting, javaProgramming, phpWebMySQL) didn't leave enough bandwidth to give it proper attention. advPHPandMySQLWeb (Spring 27, registered) withdrawn in the same move, since it requires phpWebMySQL completed first.
+
+**Core insight:** The same load-modeling pattern flagged in 10♥️'s 2026-07-05 Progress Notes entry (the advancedJavaScript withdrawal — "hubris, ambition running ahead of accurate self-modeling") recurred here, except this time it was caught via a scheduling call before a grade forced the issue.
+
+**What this unlocks:** Confirms three parallel courses, not four, as the sustainable ceiling for this degree's remaining semesters — worth weighing explicitly when planning Spring 27 and beyond.
+
 ### [2026-11-03] — Portfolio Credit Favors Original Work Over Refactored Exercises
 
 **Context:** Joker 1's 3-portfolio-project requirement included "First Pluralsight Java path project live as a portfolio project" — a lightly-refactored version of a Pluralsight exercise project. Replaced with "technical-writing-portfolio," a from-scratch GitHub repo of original technical writing samples.
