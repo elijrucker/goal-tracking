@@ -10,6 +10,7 @@ Format: [YYYY-MM-DD] — Description of change
 ### Removed
 
 - [10-hearts] — [Fall 26 > phpWebMySQL] removed from Fall 26, full subtask tree (Deliverables, Optional/Practice) dropped — retaking the course in Spring 27 instead
+- [10-hearts] — [Fall 26 > technicalReporting > Week 15] pruned — complete and logged, per the per-course delayed-sweep pruning policy
 
 ### Added
 
