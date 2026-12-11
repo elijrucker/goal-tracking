@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-11] — phpWebMySQL retake moved to Spring 27; advPHPandMySQLWeb withdrawn; technicalReporting Week 15 annotation pared down
+## [2026-12-11] — phpWebMySQL retake moved to Spring 27; advPHPandMySQLWeb withdrawn; technicalReporting Week 15 annotation pared down; math elective relocated to Inter-Semester
 
 ### Removed
 
@@ -19,6 +19,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 - [10-hearts] — [Spring 27 > advPHPandMySQLWeb] withdrawing — requires phpWebMySQL completed first, which is now being retaken in parallel
 - [10-hearts] — [Fall 26 > technicalReporting > Week 15] 5.9 dropped from the annotation (5.10)(due 2026-12-11) — 5-day grace period no longer applies for the rest of the semester
+- [10-hearts] — [Fulfill math elective requirement] relocated from Spring 27 to a new Inter-Semester block — focus shifted to the break between Fall 26 and Spring 27
 
 ---
 
