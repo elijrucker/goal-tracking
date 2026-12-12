@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-11] — technicalReporting Week 15 completed; phpWebMySQL retake moved to Spring 27; advPHPandMySQLWeb withdrawn; math elective relocated to Inter-Semester
+## [2026-12-11] — technicalReporting Week 15 completed; phpWebMySQL retake moved to Spring 27; advPHPandMySQLWeb withdrawn; math elective relocated to Inter-Semester; javaProgramming Week 13 reading material viewed
 
 ### Removed
 
@@ -25,6 +25,10 @@ Format: [YYYY-MM-DD] — Description of change
 ### Completed
 
 - [10-hearts] — [Fall 26 > technicalReporting > Week 15] 5.10 completed and submitted; Week 15 marked complete, annotation removed
+
+### Notes
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 13] Read "Release your Code", "Javadoc Overview", "Comments"; no status or annotation change
 
 ---
 
