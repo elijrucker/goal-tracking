@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-12] — javaProgramming Week 13 reading material viewed
+
+### Notes
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 13] Read "Appendix B #10 Packages"; no status or annotation change
+
+---
+
 ## [2026-12-11] — phpWebMySQL retake moved to Spring 27; advPHPandMySQLWeb withdrawn; math elective relocated to Inter-Semester; technicalReporting Week 15 completed; javaProgramming Week 13 reading material viewed
 
 ### Removed
