@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-13] — javaProgramming Week15 Checkpoint completed; Mod5Lab1 and Mod5Lab2 completed; Week 15 marked in progress; Week 13 Mod5Assignment2 removed as erroneous
+## [2026-12-13] — javaProgramming Week15 Checkpoint completed; Mod5Lab1, Mod5Lab2, and Mod5Lab3 completed; Week 15 marked in progress; Week 13 Mod5Assignment2 removed as erroneous
 
 ### Changed
 
@@ -16,6 +16,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 15] Week15 Checkpoint completed — hadn't been tracked in the annotation, discovered separately from the Final Timed Checkpoint
 - [10-hearts] — [Fall 26 > javaProgramming > Week 13] Mod5Lab1 and Mod5Lab2 completed and dropped from the annotation
+- [10-hearts] — [Fall 26 > javaProgramming > Week 14] Mod5Lab3 completed and dropped from the annotation (Mod5Lab4, Mod5Lab5 remaining)
 
 ---
 
