@@ -57,8 +57,8 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 - [/] **javaProgramming**
   - **Deliverables:**
-    - [/] Week 13 (Project4, Project4 Code Review *(recorded))(due 2026-12-11)
-    - [/] Week 15 (Challenge, Unit Testing Challenge, Final Timed Checkpoint (available 2026-12-07 - 2026-12-13))(due 2026-12-13)
+    - [/] Week 13 (Project4, Project4 Code Review (recorded))
+    - [/] Week 15 (Challenge, Unit Testing Challenge, Final Timed Checkpoint (available 2026-12-07 - 2026-12-13))
     - [ ] Week 16 (Project5)(due 2026-12-14 9AM)
 
 ---

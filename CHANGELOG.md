@@ -5,12 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-13] — javaProgramming Week 14 completed; Week15 Checkpoint completed; Mod5Lab1-4 completed; Week 15 marked in progress; Week 13 Mod5Assignment2 removed as erroneous
+## [2026-12-13] — javaProgramming Week 14 completed; Week15 Checkpoint completed; Mod5Lab1-4 completed; Week 15 marked in progress; Week 13 Mod5Assignment2 removed as erroneous; due date annotations pared down
 
 ### Changed
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 15] marked in progress
 - [10-hearts] — [Fall 26 > javaProgramming > Week 13] Mod5Assignment2 removed from the annotation — confirmed it was never an actual Week 13 deliverable, likely a course-calendar copy error from Module 4/Week 12
+- [10-hearts] — [Fall 26 > javaProgramming > Week 13] due date removed (due 2026-12-11) — date has passed
+- [10-hearts] — [Fall 26 > javaProgramming > Week 15] due date removed (due 2026-12-13) — date has passed and was redundant with the Final Timed Checkpoint's existing available-through date
 
 ### Removed
 
