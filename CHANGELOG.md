@@ -5,13 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-13] — javaProgramming Week 14 completed; Week15 Checkpoint and Mod5Lab1-4 completed; Week 15 marked in progress; Week 13/15 annotations corrected
+## [2026-12-13] — javaProgramming Week 14 completed; Week15 Checkpoint and Mod5Lab1-4 completed; Week 15 marked in progress; Week 13/15 annotations corrected; Challenge and Unit Testing Challenge relocated to Week 16
 
 ### Changed
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 15] marked in progress
 - [10-hearts] — [Fall 26 > javaProgramming > Week 13] Mod5Assignment2 removed (erroneous — likely copied over from Module 4/Week 12) and due date dropped (passed)
 - [10-hearts] — [Fall 26 > javaProgramming > Week 15] due date dropped (passed, and redundant with the Final Timed Checkpoint's available-through date)
+- [10-hearts] — [Fall 26 > javaProgramming > Week 15, Week 16] Challenge and Unit Testing Challenge relocated from Week 15 to Week 16 (due 2026-12-16), after Project5 — not required to pass the course, only for full marks, so lower priority than outstanding required deliverables
 
 ### Removed
 
