@@ -5,12 +5,11 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-12] — javaProgramming Week13 and Week14 Checkpoints completed; Week 14 marked in progress; Weeks 13 and 14 reading and lecture material viewed
+## [2026-12-12] — javaProgramming Week13 and Week14 Checkpoints completed; Week 14 marked in progress; Weeks 13-14 reading material viewed
 
 ### Notes
 
-- [10-hearts] — [Fall 26 > javaProgramming > Week 13] Read "Appendix B #10 Packages"; no status or annotation change
-- [10-hearts] — [Fall 26 > javaProgramming > Week 13, Week 14] All remaining reading and lecture material viewed; no annotation change
+- [10-hearts] — [Fall 26 > javaProgramming > Week 13, Week 14] All remaining reading and lecture material viewed, including "Appendix B #10 Packages" (Week 13); no annotation change
 
 ### Changed
 
