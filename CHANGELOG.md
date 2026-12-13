@@ -5,6 +5,18 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-13] — javaProgramming Week15 Checkpoint completed; Week 15 marked in progress
+
+### Changed
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 15] marked in progress
+
+### Completed
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 15] Week15 Checkpoint completed — hadn't been tracked in the annotation, discovered separately from the Final Timed Checkpoint
+
+---
+
 ## [2026-12-12] — javaProgramming Week13 and Week14 Checkpoints completed; Week 14 marked in progress; Weeks 13-14 reading material viewed
 
 ### Notes
