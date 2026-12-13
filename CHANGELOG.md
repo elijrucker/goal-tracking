@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-12] — javaProgramming Week 14 marked in progress; Weeks 13 and 14 reading and lecture material viewed
+## [2026-12-12] — javaProgramming Week13 Checkpoint completed; Week 14 marked in progress; Weeks 13 and 14 reading and lecture material viewed
 
 ### Notes
 
@@ -15,6 +15,10 @@ Format: [YYYY-MM-DD] — Description of change
 ### Changed
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 14] marked in progress
+
+### Completed
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 13] Week13 Checkpoint completed and dropped from the annotation (Mod5Lab1, Mod5Lab2, Mod5Assignment2 remaining)
 
 ---
 
