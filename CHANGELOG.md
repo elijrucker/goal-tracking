@@ -12,6 +12,10 @@ Format: [YYYY-MM-DD] — Description of change
 - [10-hearts] — [Fall 26 > javaProgramming > Week 15] marked in progress
 - [10-hearts] — [Fall 26 > javaProgramming > Week 13] Mod5Assignment2 removed from the annotation — confirmed it was never an actual Week 13 deliverable, likely a course-calendar copy error from Module 4/Week 12
 
+### Removed
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 14] pruned — complete and logged, per the per-course delayed-sweep pruning policy
+
 ### Completed
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 15] Week15 Checkpoint completed — hadn't been tracked in the annotation, discovered separately from the Final Timed Checkpoint
