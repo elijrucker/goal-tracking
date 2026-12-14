@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-13] — javaProgramming Week 14 completed; Week15 Checkpoint and Mod5Lab1-4 completed; Week 15 marked in progress; Week 13/15 annotations corrected; Challenge and Unit Testing Challenge relocated to Week 16
+## [2026-12-13] — javaProgramming Weeks 14 and 15 completed; Week15 Checkpoint and Mod5Lab1-4 completed; Week 13/15 annotations corrected; Challenge and Unit Testing Challenge relocated to Week 16
 
 ### Changed
 
@@ -23,6 +23,7 @@ Format: [YYYY-MM-DD] — Description of change
 - [10-hearts] — [Fall 26 > javaProgramming > Week 15] Week15 Checkpoint completed — hadn't been tracked in the annotation, discovered separately from the Final Timed Checkpoint
 - [10-hearts] — [Fall 26 > javaProgramming > Week 13] Mod5Lab1 and Mod5Lab2 completed and dropped from the annotation
 - [10-hearts] — [Fall 26 > javaProgramming > Week 14] Mod5Lab3, Mod5Lab4, and Mod5Lab5 completed, closing out Week 14
+- [10-hearts] — [Fall 26 > javaProgramming > Week 15] Final Timed Checkpoint completed, closing out Week 15
 
 ---
 
