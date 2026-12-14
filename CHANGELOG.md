@@ -17,6 +17,7 @@ Format: [YYYY-MM-DD] — Description of change
 ### Removed
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 14] pruned — complete and logged, per the per-course delayed-sweep pruning policy
+- [10-hearts] — [Fall 26 > javaProgramming > Week 15] pruned — complete and logged, per the per-course delayed-sweep pruning policy
 
 ### Completed
 
