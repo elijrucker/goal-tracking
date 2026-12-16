@@ -5,6 +5,15 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-15] — technicalReporting course completed
+
+### Completed
+
+- [10-hearts] — [Fall 26 > technicalReporting > Week 16] 6.1 completed, closing out Week 16
+- [10-hearts] — [Fall 26 > technicalReporting] Course completed — Week 16 was the last outstanding deliverable
+
+---
+
 ## [2026-12-13] — javaProgramming Weeks 14 and 15 completed; Week15 Checkpoint and Mod5Lab1-4 completed; Week 13/15 annotations corrected; Challenge and Unit Testing Challenge relocated to Week 16
 
 ### Changed
