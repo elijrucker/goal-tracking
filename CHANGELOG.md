@@ -12,6 +12,10 @@ Format: [YYYY-MM-DD] — Description of change
 - [10-hearts] — [Fall 26 > javaProgramming > Week 13] Project4 completed and dropped from the annotation
 - [10-hearts] — [Fall 26 > javaProgramming > Week 13] Project4 Code Review recording completed, closing out Week 13
 
+### Removed
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 13] pruned — complete and logged, per the per-course delayed-sweep pruning policy
+
 ---
 
 ## [2026-12-15] — technicalReporting course completed
