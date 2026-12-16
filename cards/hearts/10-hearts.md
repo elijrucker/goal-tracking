@@ -51,10 +51,6 @@ Complete the Associate's degree currently in progress. Expected completion withi
     - [ ] Week 13 (Lab11)(due 2026-12-16)
     - [ ] Week 15/16 (Project4, Final Exam)(due 2026-12-18)
 
-- [x] **technicalReporting**
-  - **Deliverables:**
-    - [x] Week 16
-
 - [/] **javaProgramming**
   - **Deliverables:**
     - [/] Week 13 (Project4, Project4 Code Review (recorded))
