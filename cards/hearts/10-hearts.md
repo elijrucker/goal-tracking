@@ -53,7 +53,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 - [/] **javaProgramming**
   - **Deliverables:**
-    - [ ] Week 16 (Project5)(due 2026-12-14 9AM), (Challenge, Unit Testing Challenge)(due 2026-12-16)
+    - [/] Week 16 (Project5)(due 2026-12-14 9AM), (Challenge, Unit Testing Challenge)(due 2026-12-16)
 
 ---
 
