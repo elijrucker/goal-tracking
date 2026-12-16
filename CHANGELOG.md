@@ -5,11 +5,12 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-16] — javaProgramming Project4 completed
+## [2026-12-16] — javaProgramming Week 13 completed
 
 ### Completed
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 13] Project4 completed and dropped from the annotation
+- [10-hearts] — [Fall 26 > javaProgramming > Week 13] Project4 Code Review recording completed, closing out Week 13
 
 ---
 
