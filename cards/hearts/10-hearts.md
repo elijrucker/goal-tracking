@@ -45,9 +45,9 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 **Fall 26**
 
-- [/] **javaProgramming**
+- [x] **javaProgramming**
   - **Deliverables:**
-    - [/] Week 16 (Project5, Challenge)(submitted; corrections made post-submission, pending instructor feedback)
+    - [x] Week 16
 
 ---
 
@@ -83,6 +83,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 ## Progress Notes
 
+- [2026-12-18] [Fall 26 > javaProgramming] Week 16 (Project5, Challenge) accepted, closing out the course — the last of the four Fall 26 courses still active, closing out Fall 26 as a whole. Final standing: technicalReporting and javaProgramming completed; advancedJavaScript and phpWebMySQL retaking in Spring 27.
 - [2026-12-17] [Fall 26 > advancedJavaScript] Opted to retake the course in Spring 27 rather than complete it this semester — same bandwidth constraint as the 2026-12-11 phpWebMySQL retake decision, the four parallel Fall 26 courses didn't leave enough room. Remaining Deliverables (Week 12, 13, 15/16) dropped and the course moved to Spring 27 (must enroll), same treatment as phpWebMySQL. This is the second time advancedJavaScript specifically has been withdrawn/deferred — see 2026-07-05 below for the first (Summer 26 → Fall 26).
 - [2026-12-11] [Fulfill math elective requirement] Relocated from Spring 27 to a new Inter-Semester block (between Fall 26 and Spring 27) — opted to focus on it during the break rather than running it alongside the Spring 27 course load, now that db_prog, advancedJava, and phpWebMySQL (retake) are already accounted for there.
 - [2026-12-11] [Fall 26 > phpWebMySQL] Opted to retake the course in Spring 27 rather than complete it this semester — bandwidth across the four parallel Fall 26 courses didn't leave enough room to give it proper attention. Full subtask tree (Deliverables, Optional/Practice) removed from Fall 26 and re-added to Spring 27 (must enroll). advPHPandMySQLWeb (Spring 27, registered) withdrawn in the same move — it requires phpWebMySQL completed first, which is now being retaken in parallel rather than already closed out. See REFLECTIONS.md (2026-12-11) for the cross-cutting load-bandwidth takeaway.

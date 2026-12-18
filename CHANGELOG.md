@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-18] — javaProgramming completed, closing out Fall 26
+
+### Completed
+
+- [10-hearts] — [Fall 26 > javaProgramming > Week 16] Project5 and Challenge accepted, closing out Week 16 and javaProgramming — the last active Fall 26 course, closing out the semester
+
+---
+
 ## [2026-12-17] — advancedJavaScript moved to Spring 27 (retake); javaProgramming Week 16 Project5 and Challenge submitted; Unit Testing Challenge dropped
 
 ### Changed
