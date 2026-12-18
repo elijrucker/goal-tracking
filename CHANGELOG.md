@@ -22,8 +22,7 @@ Format: [YYYY-MM-DD] — Description of change
 ### Changed
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 16] annotation updated (Project5, Challenge submitted; corrections made post-submission, pending instructor feedback)
-- [10-hearts] — [Fall 26 > javaProgramming > Week 16] Unit Testing Challenge due date dropped (passed)
-- [10-hearts] — [Fall 26 > javaProgramming > Week 16] Unit Testing Challenge removed from the annotation — not required to pass the course, opted not to pursue it for full marks
+- [10-hearts] — [Fall 26 > javaProgramming > Week 16] Unit Testing Challenge dropped from the annotation (due date passed; not required to pass the course, opted not to pursue it for full marks)
 - [10-hearts] — [Fall 26 > advancedJavaScript] course moved to Spring 27 (retake; must enroll) — remaining deliverables (Week 12, 13, 15/16) dropped; same bandwidth constraint behind the 2026-12-11 phpWebMySQL retake
 
 ---
