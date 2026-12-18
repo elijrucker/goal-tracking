@@ -43,14 +43,6 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 ## Subtasks
 
-**Fall 26**
-
-- [x] **javaProgramming**
-  - **Deliverables:**
-    - [x] Week 16
-
----
-
 **Inter-Semester**
 
 - [/] **Fulfill math elective requirement**

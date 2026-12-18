@@ -11,6 +11,10 @@ Format: [YYYY-MM-DD] — Description of change
 
 - [10-hearts] — [Fall 26 > javaProgramming > Week 16] Project5 and Challenge accepted, closing out Week 16 and javaProgramming — the last active Fall 26 course, closing out the semester
 
+### Removed
+
+- [10-hearts] — [Fall 26 > javaProgramming] pruned — complete and logged, per the per-course delayed-sweep pruning policy; Fall 26 header removed, now empty
+
 ---
 
 ## [2026-12-17] — advancedJavaScript moved to Spring 27 (retake); javaProgramming Week 16 Project5 and Challenge submitted; Unit Testing Challenge dropped
