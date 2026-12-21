@@ -30,7 +30,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
 ## Resources
 
 - [MATC-myMadisonCollege] https://cs.madisoncollege.edu/psc/CSPRD92/EMPLOYEE/SA/c/NUI_FRAMEWORK.PT_LANDINGPAGE.GBL - academic portal, track progress here
-- Learning Java, 6th Ed. by Loy, Niemeyer, Leuck (O'Reilly, 2023) (book) - supports javaProgramming (Fall 26)
+- Learning Java, 6th Ed. by Loy, Niemeyer, Leuck (O'Reilly, 2023) (book) - supports Inter-Semester Java continuation; rolls into advancedJava (Spring 27)
 - Eloquent JavaScript, 4th Ed. by Marijn Haverbeke (book) - supports advancedJavaScript (Fall 26)
 - You Don't Know JS: ES6 & Beyond by Kyle Simpson (book) - supports advancedJavaScript (Fall 26)
 
@@ -55,6 +55,10 @@ Complete the Associate's degree currently in progress. Expected completion withi
     - [ ] Professor Leonard College Algebra (YouTube)
     - [ ] CLEP practice exam (timed)
 
+- [/] **Continue Java study**
+  - [/] Pluralsight Java path (see Progress Notes)
+  - [ ] Learning Java, 6th Ed. (Ch. 1-15)
+
 ---
 
 **Spring 27**
@@ -76,6 +80,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 ## Progress Notes
 
+- [2026-12-21] [Inter-Semester] Added "Continue Java study" group (Pluralsight Java path, Learning Java reading) — javaProgramming, which previously housed Pluralsight tracking, closed out Fall 26, but Java study continues independently through the inter-semester window. _Learning Java, 6th Ed._ reactivated from as-needed reference (2026-10-23) back to tracked Learning Material. Plan: merge this group into advancedJava once Spring 27 begins.
 - [2026-12-18] [Fall 26 > javaProgramming] Week 16 (Project5, Challenge) accepted, closing out the course — the last of the four Fall 26 courses still active, closing out Fall 26 as a whole. Final standing: technicalReporting and javaProgramming completed; advancedJavaScript and phpWebMySQL retaking in Spring 27.
 - [2026-12-17] [Fall 26 > advancedJavaScript] Opted to retake the course in Spring 27 rather than complete it this semester — same bandwidth constraint as the 2026-12-11 phpWebMySQL retake decision, the four parallel Fall 26 courses didn't leave enough room. Remaining Deliverables (Week 12, 13, 15/16) dropped and the course moved to Spring 27 (must enroll), same treatment as phpWebMySQL. This is the second time advancedJavaScript specifically has been withdrawn/deferred — see 2026-07-05 below for the first (Summer 26 → Fall 26).
 - [2026-12-11] [Fulfill math elective requirement] Relocated from Spring 27 to a new Inter-Semester block (between Fall 26 and Spring 27) — opted to focus on it during the break rather than running it alongside the Spring 27 course load, now that db_prog, advancedJava, and phpWebMySQL (retake) are already accounted for there.
