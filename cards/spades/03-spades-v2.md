@@ -55,7 +55,7 @@ Read The Mythical Man-Month: Essays on Software Engineering by Fred Brooks (20th
   - [x] Ch. 12 — Sharp Tools
   - [x] Ch. 13 — The Whole and the Parts
   - [x] Ch. 14 — Hatching a Catastrophe
-  - [/] Ch. 15 — The Other Face (2026-11-10; p.165)
+  - [x] Ch. 15 — The Other Face
   - [ ] Ch. 16 — No Silver Bullet — Essence and Accidents of Software Engineering
   - [ ] Ch. 17 — "No Silver Bullet" Refired
   - [ ] Ch. 18 — Propositions of The Mythical Man-Month: True or False?

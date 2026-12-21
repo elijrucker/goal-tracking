@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-19] — 03-spades-v2 Ch. 15 completed
+
+### Completed
+
+- [03-spades-v2] — [Read The Mythical Man-Month > Ch. 15 — The Other Face] completed
+
+---
+
 ## [2026-12-18] — javaProgramming completed, closing out Fall 26
 
 ### Completed
