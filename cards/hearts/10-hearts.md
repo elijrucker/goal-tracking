@@ -17,6 +17,7 @@
 - **Target Completion**: Spring 2027
 - **Completion Date**:
 - **Time Invested**: ~1225 hrs
+- **Definition of Done Last Confirmed**: unconfirmed
 
 ---
 

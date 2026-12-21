@@ -31,6 +31,7 @@ Every card has these sections in order: **Card Details → Status → Goal Descr
 - **Subtasks**: Use `- [x]` / `- [ ]` / `- [/]` / `- [-]` checkboxes (`[x]` = complete, `[ ]` = not started, `[/]` = in progress, `[-]` = skipped)
 - **Prerequisites**: Reference other cards that must be completed first
 - **Unlocks**: Cards that become available after this one is completed
+- **Definition of Done Last Confirmed**: `YYYY-MM-DD` the Goal Description, Target Completion, or definition of done was last reviewed, or `unconfirmed` if it never has been. Update this whenever any of those three are reviewed or changed, even if the review concludes no change is needed.
 
 ### Subtask Tree Retention
 

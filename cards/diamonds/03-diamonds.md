@@ -17,6 +17,7 @@
 - **Target Completion**: 2026-07-01
 - **Completion Date**:
 - **Time Invested**:
+- **Definition of Done Last Confirmed**: unconfirmed
 
 ---
 

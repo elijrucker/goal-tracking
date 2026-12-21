@@ -17,6 +17,7 @@
 - **Target Completion**: -
 - **Completion Date**:
 - **Time Invested**:
+- **Definition of Done Last Confirmed**: unconfirmed
 
 ---
 

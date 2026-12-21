@@ -17,6 +17,7 @@
 - **Target Completion**: [YYYY-MM-DD]
 - **Completion Date**: [YYYY-MM-DD]
 - **Time Invested**: [Hours/Days/Months]
+- **Definition of Done Last Confirmed**: [YYYY-MM-DD or "unconfirmed"]
 
 ---
 

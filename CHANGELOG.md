@@ -5,10 +5,19 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-20] — 03-spades-v2 Chapters 13-15 light review; Ch. 16 marked in progress
+## [2026-12-21] — Drift audit on in-progress cards
+
+### Notes
+
+- [audit] — One-time drift audit run on in-progress cards; results reviewed in chat
+
+---
+
+## [2026-12-20] — "Definition of Done Last Confirmed" field added to all cards; 03-spades-v2 Chapters 13-15 light review; Ch. 16 marked in progress
 
 ### Changed
 
+- [card template] — Added "Definition of Done Last Confirmed" line to Status; all existing cards set to "unconfirmed"
 - [03-spades-v2] — [Read The Mythical Man-Month > Ch. 16 — No Silver Bullet — Essence and Accidents of Software Engineering] marked in progress, annotation updated (2026-12-20; p.192)
 
 ### Notes
