@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-21] — jack-diamonds, 02-hearts, 05-diamonds deferred; 09-clubs target cleared; 07-hearts metric note added; drift audit
+## [2026-12-21] — jack-diamonds, 02-hearts, 05-diamonds deferred; 09-clubs target cleared; 07-hearts metric note added; joker-1 job-search cadence restarted; drift audit
 
 ### Notes
 
@@ -19,6 +19,7 @@ Format: [YYYY-MM-DD] — Description of change
 - [05-diamonds] — transitioned: In Progress → Deferred (resume after open Java-specific items)
 - [09-clubs] — Target Completion cleared to TBD
 - [07-hearts] — progress note added; weight-based milestones annotated as superseded by body-fat % metric
+- [joker-1] — Job-search cadence restarted (2 sessions/week); stale September cadence annotations updated
 
 ---
 

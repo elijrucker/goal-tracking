@@ -78,7 +78,7 @@ _These are accelerants, not gates: the core goal (job offer) is achievable witho
 - [/] Apply to target companies in Berlin
   - [/] Last application submitted (2026-09-22)
   - [/] Last worked on an application (2026-09-25)
-  - [ ] Interview practice drills (2x/week) — week of 2026-09-22
+  - [ ] Interview practice drills (cadence: 2 sessions/week — Tue 7:00 PM applications, Sat 11:00 AM pipeline; restarted 2026-12-21)
     - [ ] Drill 1 (Tuesday mornings)
     - [ ] Drill 2 (Thursday mornings)
   - [/] German Writing Practice — daily (2026-09-25)
@@ -97,6 +97,7 @@ _These are accelerants, not gates: the core goal (job offer) is achievable witho
 
 ## Progress Notes
 
+- [2026-12-21] Cadence restarted after fall semester: two fixed 90-minute sessions per week (Session A: 1-2 tailored applications, English and German resumes submitted together; Session B: pipeline work such as outreach, company research, Java app portfolio). Applications per week is a ceiling, not a commitment. Review in first week of January: if both sessions were hit every week, consider a third slot; if not, shrink before the spring semester.
 - [2026-11-03] [Profile, Portfolio & Credentials > Ensure 3 strong portfolio projects are live and documented] "First Pluralsight Java path project live as a portfolio project" subtask replaced with "technical-writing-portfolio" (a plain GitHub repo of technical writing samples, viewable by a stranger, with a README explaining the collection). Pluralsight Java path projects deemphasized in favor of personal projects — a Pluralsight-path project is a lightly-refactored exercise, not an original showcase of independent work the way Project 3 and this new portfolio are. See REFLECTIONS.md (2026-11-03) for the broader portfolio-strategy rationale.
 - [2026-09-30] [Profile, Portfolio & Credentials > Project 3] Scope detail moved out of joker-1.md entirely: sprint breakdown, ADR log, and architecture notes now live in Project 3's own repository (created as part of Sprint 0), which is deliberately treated as a portfolio piece for planning/process, not just code. Future updates to this entry will be terse — a last-touched date and current/next task only, matching the deck's low-touch convention for repo-delegated projects.
 - [2026-09-30] [Profile, Portfolio & Credentials > Project 3] GUI framework decided: JavaFX over Swing, prioritizing future-proofing (active maintenance, modern practice) over Swing's zero-setup convenience.
