@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-20] — 03-spades-v2 Ch. 16 marked in progress
+
+### Changed
+
+- [03-spades-v2] — [Read The Mythical Man-Month > Ch. 16 — No Silver Bullet — Essence and Accidents of Software Engineering] marked in progress, annotation updated (2026-12-20; p.192)
+
+---
+
 ## [2026-12-19] — 03-spades-v2 Ch. 15 completed
 
 ### Completed

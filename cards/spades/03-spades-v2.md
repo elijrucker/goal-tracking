@@ -56,7 +56,7 @@ Read The Mythical Man-Month: Essays on Software Engineering by Fred Brooks (20th
   - [x] Ch. 13 — The Whole and the Parts
   - [x] Ch. 14 — Hatching a Catastrophe
   - [x] Ch. 15 — The Other Face
-  - [ ] Ch. 16 — No Silver Bullet — Essence and Accidents of Software Engineering
+  - [/] Ch. 16 — No Silver Bullet — Essence and Accidents of Software Engineering (2026-12-20; p.192)
   - [ ] Ch. 17 — "No Silver Bullet" Refired
   - [ ] Ch. 18 — Propositions of The Mythical Man-Month: True or False?
   - [ ] Ch. 19 — The Mythical Man-Month after 20 Years
