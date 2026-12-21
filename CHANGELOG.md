@@ -22,6 +22,7 @@ Format: [YYYY-MM-DD] — Description of change
 - [09-clubs] — Target Completion cleared to TBD
 - [07-hearts] — progress note added; weight-based milestones annotated as superseded by body-fat % metric
 - [joker-1] — Job-search cadence restarted (2 sessions/week); stale September cadence annotations updated
+- [10-hearts] — [Inter-Semester > Pluralsight Java path] annotation updated (2026-12-21; Searching and Sorting in a Java Book Catalog App (guided lab, 71% complete))
 
 ### Added
 

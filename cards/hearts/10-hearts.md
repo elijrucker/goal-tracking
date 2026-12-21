@@ -56,7 +56,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
     - [ ] CLEP practice exam (timed)
 
 - [/] **Continue Java study**
-  - [/] Pluralsight Java path (see Progress Notes)
+  - [/] Pluralsight Java path (2026-12-21; Searching and Sorting in a Java Book Catalog App (guided lab, 71% complete))
   - [ ] Learning Java, 6th Ed. (Ch. 1-15)
 
 ---
