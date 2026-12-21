@@ -14,7 +14,7 @@
 
 - **Current Status**: In Progress
 - **Start Date**: 2026-05-14
-- **Target Completion**: 2026-12-31
+- **Target Completion**: TBD
 - **Completion Date**:
 - **Time Invested**:
 - **Definition of Done Last Confirmed**: unconfirmed
@@ -77,6 +77,7 @@ Interview readiness is a byproduct of deep understanding, not the primary driver
 
 ## Progress Notes
 
+- [2026-12-21] Target date cleared. Work is low-priority and light-pace with 0 subtasks complete; a realistic date will be set once a steady cadence exists.
 - [2026-11-05] PROGRESS.md's subtask-fraction tracking revised: Claude Academy and LeetCode now count as single parent-level tasks rather than their individual children, since both prune closed children after logging (LeetCode joined Claude Academy as a pruning series on 2026-10-15). Counting children directly made the fraction cycle rather than accumulate. Supersedes the 2026-09-28 note's "revisit if Claude Academy grows to dominate" trigger — the second dynamic series arriving sooner than expected is what prompted the revisit. Fraction moves from 0/26 (all children) to 0/11 (bounded groups + 2 parent-level entries).
 - [2026-10-26] Data Structures and Algorithms Specialization downgraded from top priority to queued — supersedes the 2026-08-25 top-priority placement. The Pluralsight Java path's projects, lightly refactored, are the more direct route to a live portfolio project, which is the bigger current blocker to entry-level applications; the DSA course is useful later but not required for entry-level roles. Starts alongside the Java path once the first portfolio project is live, at a light pace.
 - [2026-10-15] Added _Ace Your Next Coding Interview by Learning Algorithms_ (Cogniterra) as a resource and auxiliary subtask, nested as a sibling under the Coursera specialization's module list — purchased as a companion to the Data Structures and Algorithms Specialization, tracked in parallel to its own modules rather than mirrored module-for-module, matching the Learning Java, 6th Ed./Pluralsight auxiliary pattern on 10-hearts.

@@ -5,11 +5,20 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-21] — Drift audit on in-progress cards
+## [2026-12-21] — jack-diamonds, 02-hearts, 05-diamonds deferred; 09-clubs target cleared; 07-hearts metric note added; drift audit
 
 ### Notes
 
 - [audit] — One-time drift audit run on in-progress cards; results reviewed in chat
+- [audit] — Drift audit follow-up: decisions batched from 2026-12-20 audit; joker-1 reviewed, no change to target
+
+### Changed
+
+- [jack-diamonds] — transitioned: In Progress → Deferred
+- [02-hearts] — transitioned: In Progress → Deferred
+- [05-diamonds] — transitioned: In Progress → Deferred (resume after open Java-specific items)
+- [09-clubs] — Target Completion cleared to TBD
+- [07-hearts] — progress note added; weight-based milestones annotated as superseded by body-fat % metric
 
 ---
 

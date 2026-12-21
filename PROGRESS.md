@@ -7,9 +7,9 @@ A running record of completed cards, milestones, and reflections. Updated each t
 ## Summary
 
 - **Cards Completed**: 5 / 52
-- **Cards In Progress**: 9
+- **Cards In Progress**: 6
 - **Cards Preparing**: 6
-- **Cards Deferred**: 5
+- **Cards Deferred**: 8
 - **Current Streak**: 5 cards
 - **Last Completed**: 5♥️ Weight Loss: 25 lbs (2026-06-14)
 - **Deck Started**: 2026-02-13
@@ -18,21 +18,21 @@ A running record of completed cards, milestones, and reflections. Updated each t
 
 | Suit        | Completed | In Progress | Preparing | Deferred | Not Started | Total  |
 | ----------- | --------- | ----------- | --------- | -------- | ----------- | ------ |
-| ♦️ Diamonds | 2         | 2           | 2         | 1        | 6           | 13     |
+| ♦️ Diamonds | 2         | 0           | 2         | 3        | 6           | 13     |
 | ♣️ Clubs    | 1         | 1           | 3         | 0        | 8           | 13     |
 | ♠️ Spades   | 1         | 1           | 0         | 1        | 11          | 14     |
-| ♥️ Hearts   | 1         | 4           | 0         | 3        | 5           | 13     |
+| ♥️ Hearts   | 1         | 3           | 0         | 4        | 5           | 13     |
 | 🃏 Jokers   | 0         | 1           | 1         | 0        | 0           | 2      |
-| **Total**   | **5**     | **9**       | **6**     | **5**    | **30**      | **55** |
+| **Total**   | **5**     | **6**       | **6**     | **8**    | **30**      | **55** |
 
 ### Completion by Color Tier
 
 | Tier                    | Completed | In Progress | Total |
 | ----------------------- | --------- | ----------- | ----- |
-| 🟢 Green (Foundational) | 4         | 2           | 13    |
-| 🔵 Blue (Moderate)      | 1         | 2           | 12    |
+| 🟢 Green (Foundational) | 4         | 1           | 13    |
+| 🔵 Blue (Moderate)      | 1         | 1           | 12    |
 | 🟡 Yellow (Substantial) | 0         | 1           | 8     |
-| 🟠 Orange (Advanced)    | 0         | 2           | 8     |
+| 🟠 Orange (Advanced)    | 0         | 1           | 8     |
 | 🔴 Red (Elite)          | 0         | 1           | 12    |
 
 ### On the Board
@@ -42,11 +42,8 @@ A running record of completed cards, milestones, and reflections. Updated each t
 | 3♠️  | The Mythical Man-Month (V2)      | In Progress | 12/20               |
 | 7♥️  | Weight Loss: 50 lbs              | In Progress | 0/6                 |
 | 10♥️ | Complete Associate's Degree      | In Progress | 52/63 units         |
-| J♦️  | AWS Skill Builder Learning Plan  | In Progress | 1/11                |
 | 🃏1  | Software Developer Job in Berlin | In Progress | 0/7 Prerequisites\* |
-| 2♥️  | Index Investing Fundamentals     | In Progress | 0/5                 |
 | 9♣️  | Interview Prep & Algorithmic Practice | In Progress | 0/11\*              |
-| 5♦️  | Python Reinforcement & Deep Dive | In Progress | 2/5                 |
 | A♥️  | Complete Bachelor's Degree       | In Progress | Pending transfer credit evaluation |
 
 \* 🃏1 tracks Prerequisite completion (AWS Cert, Full-Stack App, Interview Prep & Algorithmic Practice, Associate's

@@ -12,9 +12,9 @@
 
 ## Status
 
-- **Current Status**: In Progress
+- **Current Status**: Deferred
 - **Start Date**: 2026-08-11
-- **Target Completion**:
+- **Target Completion**: TBD (deferred)
 - **Completion Date**:
 - **Time Invested**:
 - **Definition of Done Last Confirmed**: unconfirmed
@@ -55,6 +55,7 @@ Build or source an Anki deck for Python and establish a consistent spaced repeti
 
 ## Progress Notes
 
+- [2026-12-21] Deferred until all open Java-specific items are resolved; resume then.
 - [2026-08-12] Fluent Python priority topics identified during 3♦️ Ch. 9 session: generators/iterators (no prior language parallel), decorators (higher-order function equivalent), context managers, dunder methods, comprehensions beyond lists, type hints. Concurrency deferred — prior C#/JS exposure sufficient for now.
 - [2026-08-11] Promoted to In Progress. "Python fundamentals" deck rediscovered during phone declutter, loaded into AnkiDroid. Prerequisite on 3♦️ reclassified as accelerant rather than hard gate — deck content expected to mix review with material not yet covered in 3♦️.
 
