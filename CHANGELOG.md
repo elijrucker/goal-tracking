@@ -5,6 +5,18 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-22] — 09-clubs: freeCodeCamp Full-Stack Curriculum added as a new dynamic series
+
+### Added
+
+- [09-clubs] — freeCodeCamp Certified Full-Stack Developer Curriculum added as a new dynamic series (resumed 2026-12-22); tracked for daily interaction only, no completion target set
+
+### Changed
+
+- [09-clubs] — [freeCodeCamp Certified Full-Stack Developer Curriculum] annotation updated (2026-12-21; HTML Fundamentals)
+
+---
+
 ## [2026-12-21] — jack-diamonds, 02-hearts, 05-diamonds deferred; 09-clubs target cleared; 07-hearts metric note added; joker-1 job-search cadence restarted; 10-hearts Java study continuation added; drift audit
 
 ### Notes
