@@ -33,6 +33,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
 - Learning Java, 6th Ed. by Loy, Niemeyer, Leuck (O'Reilly, 2023) (book) - supports Inter-Semester Java continuation; rolls into advancedJava (Spring 27)
 - Eloquent JavaScript, 4th Ed. by Marijn Haverbeke (book) - supports advancedJavaScript (Fall 26)
 - You Don't Know JS: ES6 & Beyond by Kyle Simpson (book) - supports advancedJavaScript (Fall 26)
+- [Maven – Getting Started Guide] https://maven.apache.org/guides/getting-started - supports Inter-Semester Java continuation
 
 ---
 
@@ -58,6 +59,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
 - [/] **Continue Java study**
   - [/] Pluralsight Java path (2026-12-21; Searching and Sorting in a Java Book Catalog App (guided lab, 71% complete))
   - [ ] Learning Java, 6th Ed. (Ch. 1-15)
+  - [ ] Maven – Getting Started Guide (maven.apache.org/guides/getting-started) — build a small project with a `pom.xml`, dependencies and tests (supplements Pluralsight Maven intro; Learning Java Ch. 3 doesn't cover Maven)
 
 ---
 

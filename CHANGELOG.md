@@ -5,11 +5,12 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-22] — 09-clubs: freeCodeCamp Full-Stack Curriculum added as a new dynamic series
+## [2026-12-22] — 09-clubs: freeCodeCamp Full-Stack Curriculum added as a new dynamic series; 10-hearts Maven subtask added
 
 ### Added
 
 - [09-clubs] — freeCodeCamp Certified Full-Stack Developer Curriculum added as a new dynamic series (resumed 2026-12-22); tracked for daily interaction only, no completion target set
+- [10-hearts] — [Inter-Semester > Continue Java study] Maven – Getting Started Guide subtask added, with matching Resources entry
 
 ### Changed
 
