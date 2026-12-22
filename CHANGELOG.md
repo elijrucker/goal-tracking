@@ -21,8 +21,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ### Notes
 
-- [audit] — One-time drift audit run on in-progress cards; results reviewed in chat
-- [audit] — Drift audit follow-up: decisions batched from 2026-12-20 audit; joker-1 reviewed, no change to target
+- [audit] — Drift audit run on in-progress cards (results reviewed in chat); follow-up decisions batched from it, joker-1 reviewed with no change to target
 - [king-diamonds, ace-diamonds] — Progress notes added: AWS chain is a post-offer goal, deferred with J♦️
 - [jack-diamonds] — Resume trigger defined: after Java and Python goals are resolved
 
