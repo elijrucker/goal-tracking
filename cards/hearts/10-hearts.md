@@ -58,7 +58,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 - [/] **Continue Java study**
   - [/] Pluralsight Java path (2026-12-21; Searching and Sorting in a Java Book Catalog App (guided lab, 71% complete))
-  - [ ] Learning Java, 6th Ed. (Ch. 1-15)
+  - [/] Learning Java, 6th Ed. (Ch. 1-15) (2026-12-22; Ch. 2)
   - [ ] Maven – Getting Started Guide (maven.apache.org/guides/getting-started) — build a small project with a `pom.xml`, dependencies and tests (supplements Pluralsight Maven intro; Learning Java Ch. 3 doesn't cover Maven)
 
 ---
