@@ -22,7 +22,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ### Changed
 
-- [09-clubs] — [freeCodeCamp Certified Full-Stack Developer Curriculum] annotation updated (2026-12-21; HTML Fundamentals)
+- [09-clubs] — [freeCodeCamp Certified Full-Stack Developer Curriculum] annotation updated (2026-12-22; Understanding How HTML Affects SEO)
 - [10-hearts] — [Inter-Semester > Continue Java study > Learning Java, 6th Ed.] marked in progress, annotation updated (2026-12-22; Ch. 2)
 
 ---

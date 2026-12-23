@@ -73,7 +73,7 @@ Interview readiness is a byproduct of deep understanding, not the primary driver
   - [ ] Solve 10 Hard problems
   - [ ] Review and internalize all solutions — prioritize understanding over output
   - [ ] Explore company-tagged problems for exposure to real-world problem patterns
-- [/] freeCodeCamp Certified Full-Stack Developer Curriculum (2026-12-21; HTML Fundamentals)
+- [/] freeCodeCamp Certified Full-Stack Developer Curriculum (2026-12-22; Understanding How HTML Affects SEO)
 
 ---
 
