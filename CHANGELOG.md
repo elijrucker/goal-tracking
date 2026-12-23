@@ -17,7 +17,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ### Added
 
-- [09-clubs] — freeCodeCamp Certified Full-Stack Developer Curriculum added as a new dynamic series (resumed 2026-12-22); tracked for daily interaction only, no completion target set
+- [09-clubs] — freeCodeCamp Certified Full-Stack Developer Curriculum added as a new dynamic series (resumed 2026-12-22); tracked for daily interaction only, no completion target
 - [10-hearts] — [Inter-Semester > Continue Java study] Maven – Getting Started Guide subtask added, with matching Resources entry
 
 ### Changed
