@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-23] — 10-hearts: Learning Java Ch. 1 completed
+
+### Completed
+
+- [10-hearts] — [Inter-Semester > Continue Java study > Learning Java, 6th Ed.] Ch. 1 completed and dropped from the annotation
+
+---
+
 ## [2026-12-22] — 09-clubs: freeCodeCamp Full-Stack Curriculum added as a new dynamic series; 10-hearts Maven subtask added
 
 ### Added
