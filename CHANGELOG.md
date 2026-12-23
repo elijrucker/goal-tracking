@@ -5,11 +5,15 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-23] — 10-hearts: Learning Java Ch. 1 completed
+## [2026-12-23] — 10-hearts: Learning Java Ch. 1 completed; 09-clubs freeCodeCamp progress annotation updated
 
 ### Completed
 
 - [10-hearts] — [Inter-Semester > Continue Java study > Learning Java, 6th Ed.] Ch. 1 completed and dropped from the annotation
+
+### Changed
+
+- [09-clubs] — [freeCodeCamp Certified Full-Stack Developer Curriculum] annotation updated (2026-12-23; Working with Audio and Video Elements)
 
 ---
 
