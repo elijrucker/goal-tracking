@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-24] — 09-clubs freeCodeCamp progress annotation updated
+
+### Changed
+
+- [09-clubs] — [freeCodeCamp Certified Full-Stack Developer Curriculum] annotation updated (2026-12-24; Build an HTML Video Player)
+
+---
+
 ## [2026-12-23] — 10-hearts: Learning Java Ch. 1 completed; 09-clubs freeCodeCamp progress annotation updated
 
 ### Completed
