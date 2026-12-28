@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-27] — 09-clubs freeCodeCamp progress annotation updated
+
+### Changed
+
+- [09-clubs] — [freeCodeCamp Certified Full-Stack Developer Curriculum] annotation updated (2026-12-27; Understanding Nuanced Semantic Elements)
+
+---
+
 ## [2026-12-26] — 09-clubs freeCodeCamp progress annotation updated
 
 ### Changed
