@@ -51,7 +51,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
   - **Deliverables:**
     - [ ] Pass CLEP College Algebra (target score: 50+)
   - **Learning Material:**
-    - [/] Modern States CLEP College Algebra course (2026-08-05; 1.2 review pending)
+    - [/] Modern States CLEP College Algebra course (2026-12-28; 1.2)
     - [ ] ALEKS diagnostic
     - [ ] Professor Leonard College Algebra (YouTube)
     - [ ] CLEP practice exam (timed)

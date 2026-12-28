@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-28] — 03-spades-v2 Ch. 16 review note added; 09-clubs freeCodeCamp progress annotation updated
+## [2026-12-28] — 03-spades-v2 Ch. 16 review note added; 09-clubs freeCodeCamp progress annotation updated; 10-hearts Modern States CLEP Algebra restarted
 
 ### Notes
 
@@ -14,6 +14,7 @@ Format: [YYYY-MM-DD] — Description of change
 ### Changed
 
 - [09-clubs] — [freeCodeCamp Certified Full-Stack Developer Curriculum] annotation updated (2026-12-28; Working with Specialized Semantic Elements)
+- [10-hearts] — [Inter-Semester > Fulfill math elective requirement > Modern States CLEP College Algebra course] restarted after stale progress; annotation updated (2026-12-28; 1.2)
 
 ---
 
