@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-25] — 09-clubs freeCodeCamp progress annotation updated
+
+### Changed
+
+- [09-clubs] — [freeCodeCamp Certified Full-Stack Developer Curriculum] annotation updated (2026-12-25; Working with the iframe Element)
+
+---
+
 ## [2026-12-24] — 09-clubs freeCodeCamp progress annotation updated
 
 ### Changed
