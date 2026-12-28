@@ -5,11 +5,15 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-28] — 03-spades-v2 Ch. 16 review note added
+## [2026-12-28] — 03-spades-v2 Ch. 16 review note added; 09-clubs freeCodeCamp progress annotation updated
 
 ### Notes
 
 - [03-spades-v2] — Ch. 16 (No Silver Bullet) review note added, completing the 2026-12-20 partial note
+
+### Changed
+
+- [09-clubs] — [freeCodeCamp Certified Full-Stack Developer Curriculum] annotation updated (2026-12-28; Working with Specialized Semantic Elements)
 
 ---
 
