@@ -21,7 +21,11 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-25] — 09-clubs freeCodeCamp progress annotation updated
+## [2026-12-25] — 03-spades-v2 Ch. 16 completed; 09-clubs freeCodeCamp progress annotation updated
+
+### Completed
+
+- [03-spades-v2] — [Read The Mythical Man-Month > Ch. 16 — No Silver Bullet — Essence and Accidents of Software Engineering] completed
 
 ### Changed
 
