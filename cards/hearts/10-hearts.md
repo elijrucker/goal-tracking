@@ -12,7 +12,7 @@
 
 ## Status
 
-- **Current Status**: In Progress (Units Completed 52/63)
+- **Current Status**: In Progress (Units Completed 54/63)
 - **Start Date**: 2023-09-01
 - **Target Completion**: Spring 2027
 - **Completion Date**:
@@ -30,10 +30,10 @@ Complete the Associate's degree currently in progress. Expected completion withi
 ## Resources
 
 - [MATC-myMadisonCollege] https://cs.madisoncollege.edu/psc/CSPRD92/EMPLOYEE/SA/c/NUI_FRAMEWORK.PT_LANDINGPAGE.GBL - academic portal, track progress here
-- Learning Java, 6th Ed. by Loy, Niemeyer, Leuck (O'Reilly, 2023) (book) - supports Inter-Semester Java continuation; rolls into advancedJava (Spring 27)
+- Learning Java, 6th Ed. by Loy, Niemeyer, Leuck (O'Reilly, 2023) (book) - supports advancedJava (Spring 27)
 - Eloquent JavaScript, 4th Ed. by Marijn Haverbeke (book) - supports advancedJavaScript (Fall 26)
 - You Don't Know JS: ES6 & Beyond by Kyle Simpson (book) - supports advancedJavaScript (Fall 26)
-- [Maven – Getting Started Guide] https://maven.apache.org/guides/getting-started - supports Inter-Semester Java continuation
+- [Maven – Getting Started Guide] https://maven.apache.org/guides/getting-started - supports advancedJava (Spring 27)
 
 ---
 
@@ -45,9 +45,17 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 ## Subtasks
 
-**Inter-Semester**
+**Spring 27**
 
-- [/] **Fulfill math elective requirement**
+- [ ] **db_prog** (registered)
+- [ ] **advancedJava** (registered)
+  - **Learning Material:**
+    - [/] Pluralsight Java path (2026-12-21; Searching and Sorting in a Java Book Catalog App (guided lab, 71% complete))
+    - [/] Learning Java, 6th Ed. (2026-12-23; Ch. 2)
+    - [ ] Maven – Getting Started Guide (maven.apache.org/guides/getting-started) — build a small project with a `pom.xml`, dependencies and tests (supplements Pluralsight Maven intro; Learning Java Ch. 3 doesn't cover Maven)
+- [ ] **phpWebMySQL** (retake; registered)
+- [ ] **advancedJavaScript** (retake; registered; instructor consent — resubmit prior uploads, submit missed deliverable in January)
+- [/] **Math of Finance requirement (via CLEP College Algebra)**
   - **Deliverables:**
     - [ ] Pass CLEP College Algebra (target score: 50+)
   - **Learning Material:**
@@ -56,20 +64,13 @@ Complete the Associate's degree currently in progress. Expected completion withi
     - [ ] Professor Leonard College Algebra (YouTube)
     - [ ] CLEP practice exam (timed)
 
-- [/] **Continue Java study**
-  - [/] Pluralsight Java path (2026-12-21; Searching and Sorting in a Java Book Catalog App (guided lab, 71% complete))
-  - [/] Learning Java, 6th Ed. (2026-12-23; Ch. 2)
-  - [ ] Maven – Getting Started Guide (maven.apache.org/guides/getting-started) — build a small project with a `pom.xml`, dependencies and tests (supplements Pluralsight Maven intro; Learning Java Ch. 3 doesn't cover Maven)
-
 ---
 
-**Spring 27**
+**Outstanding Requirements**
 
-- [ ] **db_prog** (registered)
-- [ ] **advancedJava** (registered)
-- [-] **advPHPandMySQLWeb** (withdrawing — requires phpWebMySQL completed first, retaking in parallel)
-- [ ] **phpWebMySQL** (retake; must enroll)
-- [ ] **advancedJavaScript** (retake; must enroll)
+- [ ] **Enterprise Java** — final required course; not offered Spring 27 (alternates also unavailable); requires advancedJava completed first; revisit Summer/Fall 27
+- [ ] **Fulfill internship requirement** — not actively pursued; plan is to accredit current job (or future product/dev work) via the internship coordinator
+- [ ] **Contact Franklin University re: Bachelor's course requirements** — reach out during Spring or Summer 27, ahead of a possible Fall 27 Enterprise Java enrollment, to confirm what else Franklin requires post-Associate's; aims to enroll in everything needed at once that fall rather than just the one course
 
 ---
 
@@ -82,6 +83,12 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 ## Progress Notes
 
+- [2026-12-29] Added a third Outstanding Requirements item: contact Franklin University during Spring or Summer 27 to confirm the full set of Bachelor's course requirements, ahead of a possible Fall 27 Enterprise Java enrollment. Rationale: if a course is needed that fall anyway, better to enroll in everything Franklin requires at once rather than just the one Associate's-required course.
+- [2026-12-29] Units Completed updated 52/63 → 54/63, anchored to the Madison College Degree Progress Report prepared 2026-12-21 (end of Fall 26) rather than the prior manual recalculation — resolves a small discrepancy without further guesswork. advancedJavaScript and phpWebMySQL both remain tracked as open/retaking in Spring 27 regardless of this update.
+- [2026-12-29] Renamed "Fulfill math elective requirement" to "Math of Finance requirement (via CLEP College Algebra)" — Math of Finance is the official requirement title per the academic progress report; CLEP College Algebra is the specific exam being used to satisfy it. Keeping both in one name ties the card to official school documentation while keeping the actual fulfillment mechanism visible; if a different course ever ends up satisfying the requirement, only the parenthetical needs to change.
+- [2026-12-29] Spring 27 enrollment finalized: db_prog and advancedJava unchanged; advPHPandMySQLWeb unenrollment confirmed and pruned (required phpWebMySQL completed first, which is now retaking in parallel); phpWebMySQL and advancedJavaScript re-enrolled as retakes. Both instructors have consented to a reduced course load rather than a full retake — advancedJavaScript: resubmit work already uploaded, then upload the deliverable missed this semester early in January; phpWebMySQL: submit only what was missed, specifics to be worked out with the instructor once the semester starts (2027-01-16).
+- [2026-12-29] Inter-Semester block dissolved and merged into Spring 27, ahead of the original "once Spring 27 begins" timeline — enrollment is confirmed and the semester starts in about two weeks, so this is being treated as pre-semester planning. "Fulfill math elective requirement" (now "Math of Finance requirement (via CLEP College Algebra)") relocated under Spring 27 (the lighter advancedJavaScript/phpWebMySQL retake load also frees up more runway for CLEP). "Continue Java study" folded directly into advancedJava's Learning Material group rather than staying a separate entry, since that was already the standing plan (2026-12-21) and the semester start is close enough to do it now.
+- [2026-12-29] Added "Outstanding Requirements" block for two previously untracked items blocking graduation: Enterprise Java (the final required course; not offered Spring 27, and neither are its alternates; gated behind advancedJava; to be revisited Summer or Fall 27) and the internship requirement (not actively pursued — per a prior conversation with faculty advisors, the plan is to get the current job accredited as an internship, or a future product/dev role if one materializes first, via the school's internship coordinator).
 - [2026-12-21] [Inter-Semester] Added "Continue Java study" group (Pluralsight Java path, Learning Java reading) — javaProgramming, which previously housed Pluralsight tracking, closed out Fall 26, but Java study continues independently through the inter-semester window. _Learning Java, 6th Ed._ reactivated from as-needed reference (2026-10-23) back to tracked Learning Material. Plan: merge this group into advancedJava once Spring 27 begins.
 - [2026-12-18] [Fall 26 > javaProgramming] Week 16 (Project5, Challenge) accepted, closing out the course — the last of the four Fall 26 courses still active, closing out Fall 26 as a whole. Final standing: technicalReporting and javaProgramming completed; advancedJavaScript and phpWebMySQL retaking in Spring 27.
 - [2026-12-17] [Fall 26 > advancedJavaScript] Opted to retake the course in Spring 27 rather than complete it this semester — same bandwidth constraint as the 2026-12-11 phpWebMySQL retake decision, the four parallel Fall 26 courses didn't leave enough room. Remaining Deliverables (Week 12, 13, 15/16) dropped and the course moved to Spring 27 (must enroll), same treatment as phpWebMySQL. This is the second time advancedJavaScript specifically has been withdrawn/deferred — see 2026-07-05 below for the first (Summer 26 → Fall 26).

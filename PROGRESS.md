@@ -41,7 +41,7 @@ A running record of completed cards, milestones, and reflections. Updated each t
 | ---- | -------------------------------- | ----------- | ------------------- |
 | 3♠️  | The Mythical Man-Month (V2)      | In Progress | 12/20               |
 | 7♥️  | Weight Loss: 50 lbs              | In Progress | 0/6                 |
-| 10♥️ | Complete Associate's Degree      | In Progress | 52/63 units         |
+| 10♥️ | Complete Associate's Degree      | In Progress | 54/63 units         |
 | 🃏1  | Software Developer Job in Berlin | In Progress | 0/7 Prerequisites\* |
 | 9♣️  | Interview Prep & Algorithmic Practice | In Progress | 0/12\*              |
 | A♥️  | Complete Bachelor's Degree       | In Progress | Pending transfer credit evaluation |

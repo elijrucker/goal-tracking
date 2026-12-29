@@ -5,6 +5,26 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-29] — 10-hearts Spring 27 enrollment finalized; Inter-Semester merged into Spring 27; math elective renamed; Outstanding Requirements block added
+
+### Changed
+
+- [10-hearts] — Spring 27 enrollment finalized: phpWebMySQL and advancedJavaScript re-enrolled as retakes, both with instructor consent to submit/resubmit missed work rather than retake in full; db_prog and advancedJava unchanged
+- [10-hearts] — Inter-Semester block dissolved and merged into Spring 27: "Fulfill math elective requirement" relocated under Spring 27; "Continue Java study" folded into advancedJava's Learning Material group
+- [10-hearts] — "Fulfill math elective requirement" renamed to "Math of Finance requirement (via CLEP College Algebra)" to match the official requirement title on the academic progress report, while keeping the fulfilling exam visible
+- [10-hearts] — Units Completed updated (52/63 → 54/63) per the Madison College Degree Progress Report prepared 2026-12-21; PROGRESS.md's On the Board figure updated to match
+
+### Removed
+
+- [10-hearts] — [Spring 27 > advPHPandMySQLWeb] pruned — unenrollment confirmed (required phpWebMySQL completed first, now retaking in parallel)
+
+### Added
+
+- [10-hearts] — New "Outstanding Requirements" block added for two previously untracked graduation-blocking items: Enterprise Java (final required course, not offered Spring 27, gated behind advancedJava) and the internship requirement (not actively pursued; job-accreditation path identified)
+- [10-hearts] — [Outstanding Requirements] added a third item: contact Franklin University (Spring/Summer 27) to confirm full Bachelor's course requirements ahead of a possible Fall 27 Enterprise Java enrollment
+
+---
+
 ## [2026-12-28] — 03-spades-v2 Ch. 16 review note added; 09-clubs freeCodeCamp progress annotation updated; 10-hearts Modern States CLEP Algebra restarted
 
 ### Notes
