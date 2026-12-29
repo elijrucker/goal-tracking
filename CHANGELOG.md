@@ -13,6 +13,8 @@ Format: [YYYY-MM-DD] — Description of change
 - [10-hearts] — Inter-Semester block dissolved and merged into Spring 27: "Fulfill math elective requirement" relocated under Spring 27; "Continue Java study" folded into advancedJava's Learning Material group
 - [10-hearts] — "Fulfill math elective requirement" renamed to "Math of Finance requirement (via CLEP College Algebra)" to match the official requirement title on the academic progress report, while keeping the fulfilling exam visible
 - [10-hearts] — Units Completed updated (52/63 → 54/63) per the Madison College Degree Progress Report prepared 2026-12-21; PROGRESS.md's On the Board figure updated to match
+- [10-hearts] — [Math of Finance requirement] annotated with CLEP eligibility confirmation from both MATC and Franklin (prior correspondence, previously only referenced externally)
+- [ace-hearts] — [Fulfill statistics requirement] annotated with Franklin's confirmation that MATH 215 can't be satisfied via CLEP but accepts DSST Principles of Statistics (same correspondence)
 
 ### Removed
 
@@ -21,7 +23,9 @@ Format: [YYYY-MM-DD] — Description of change
 ### Added
 
 - [10-hearts] — New "Outstanding Requirements" block added for two previously untracked graduation-blocking items: Enterprise Java (final required course, not offered Spring 27, gated behind advancedJava) and the internship requirement (not actively pursued; job-accreditation path identified)
-- [10-hearts] — [Outstanding Requirements] added a third item: contact Franklin University (Spring/Summer 27) to confirm full Bachelor's course requirements ahead of a possible Fall 27 Enterprise Java enrollment
+- [10-hearts] — [Outstanding Requirements] Franklin University outreach cross-referenced (task itself tracked on A♥️)
+- [ace-hearts] — [Subtasks] added "Contact Franklin University" (Spring/Summer 27) to confirm full B.S. CS course requirements ahead of Fall 27 enrollment, relocated here from 10-hearts' Outstanding Requirements since it's a Bachelor's-requirements check-in rather than an Associate's one; added as top item with a child to confirm which other courses can be taken at MATC
+- [ace-hearts] — [Subtasks] "Complete lower-division requirements"/"Complete upper-division coursework" clarified as MATC-eligible vs. Franklin-only courses, respectively; "Fulfill statistics requirement" moved under lower-division to match
 
 ---
 

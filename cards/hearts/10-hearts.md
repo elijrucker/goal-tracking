@@ -55,7 +55,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
     - [ ] Maven – Getting Started Guide (maven.apache.org/guides/getting-started) — build a small project with a `pom.xml`, dependencies and tests (supplements Pluralsight Maven intro; Learning Java Ch. 3 doesn't cover Maven)
 - [ ] **phpWebMySQL** (retake; registered)
 - [ ] **advancedJavaScript** (retake; registered; instructor consent — resubmit prior uploads, submit missed deliverable in January)
-- [/] **Math of Finance requirement (via CLEP College Algebra)**
+- [/] **Math of Finance requirement (via CLEP College Algebra)** (CLEP eligibility confirmed by both MATC and Franklin)
   - **Deliverables:**
     - [ ] Pass CLEP College Algebra (target score: 50+)
   - **Learning Material:**
@@ -70,7 +70,7 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 - [ ] **Enterprise Java** — final required course; not offered Spring 27 (alternates also unavailable); requires advancedJava completed first; revisit Summer/Fall 27
 - [ ] **Fulfill internship requirement** — not actively pursued; plan is to accredit current job (or future product/dev work) via the internship coordinator
-- [ ] **Contact Franklin University re: Bachelor's course requirements** — reach out during Spring or Summer 27, ahead of a possible Fall 27 Enterprise Java enrollment, to confirm what else Franklin requires post-Associate's; aims to enroll in everything needed at once that fall rather than just the one course
+- Franklin University Bachelor's-requirements outreach — tracked on A♥️ (feeds Fall 27 enrollment planning alongside a possible Enterprise Java enrollment here)
 
 ---
 
@@ -83,7 +83,8 @@ Complete the Associate's degree currently in progress. Expected completion withi
 
 ## Progress Notes
 
-- [2026-12-29] Added a third Outstanding Requirements item: contact Franklin University during Spring or Summer 27 to confirm the full set of Bachelor's course requirements, ahead of a possible Fall 27 Enterprise Java enrollment. Rationale: if a course is needed that fall anyway, better to enroll in everything Franklin requires at once rather than just the one Associate's-required course.
+- [2026-12-29] Surfaced the Franklin University admissions correspondence previously referenced only as "retained externally" (2026-07-05): Franklin confirmed CLEP College Algebra satisfies MATH 160; a DSST College Algebra equivalent also exists (Fundamentals of College Algebra) as an alternate route, not currently used since the CLEP push is already underway. Same correspondence also confirmed MATH 215 (statistics, tracked on A♥️) can't be satisfied via CLEP but accepts DSST Principles of Statistics — matching what A♥️ already has planned. Also confirmed: MATC Enrollment Services separately confirmed CLEP College Algebra satisfies the Math of Finance requirement within the current MATC program — this (not just the Franklin equivalency) is why the series lives on 10♥️ rather than A♥️.
+- [2026-12-29] Franklin University outreach (confirm full Bachelor's course requirements ahead of a possible Fall 27 Enterprise Java enrollment) tracked on A♥️ instead of here — it's a Bachelor's-requirements check-in, not an Associate's one. Left a cross-reference under Outstanding Requirements since it still feeds this card's Fall 27 planning.
 - [2026-12-29] Units Completed updated 52/63 → 54/63, anchored to the Madison College Degree Progress Report prepared 2026-12-21 (end of Fall 26) rather than the prior manual recalculation — resolves a small discrepancy without further guesswork. advancedJavaScript and phpWebMySQL both remain tracked as open/retaking in Spring 27 regardless of this update.
 - [2026-12-29] Renamed "Fulfill math elective requirement" to "Math of Finance requirement (via CLEP College Algebra)" — Math of Finance is the official requirement title per the academic progress report; CLEP College Algebra is the specific exam being used to satisfy it. Keeping both in one name ties the card to official school documentation while keeping the actual fulfillment mechanism visible; if a different course ever ends up satisfying the requirement, only the parenthetical needs to change.
 - [2026-12-29] Spring 27 enrollment finalized: db_prog and advancedJava unchanged; advPHPandMySQLWeb unenrollment confirmed and pruned (required phpWebMySQL completed first, which is now retaking in parallel); phpWebMySQL and advancedJavaScript re-enrolled as retakes. Both instructors have consented to a reduced course load rather than a full retake — advancedJavaScript: resubmit work already uploaded, then upload the deliverable missed this semester early in January; phpWebMySQL: submit only what was missed, specifics to be worked out with the instructor once the semester starts (2027-01-16).
