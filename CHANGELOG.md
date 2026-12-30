@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-30] — 09-clubs PROGRESS.md tracking redesigned to series-level completion; Claude Academy Introduction to Agent Skills completed and pruned; freeCodeCamp progress annotation updated; joker-1 interview practice drills removed; stale joker-1 cross-references in README/WORKFLOW fixed; joker-1 Prerequisites reordered by transition likelihood
+## [2026-12-30] — 09-clubs PROGRESS.md tracking redesigned to series-level completion; Claude Academy Introduction to Agent Skills completed and pruned; freeCodeCamp progress annotation updated; joker-1 interview practice drills removed; stale joker-1 cross-references in README/WORKFLOW fixed; joker-1 Prerequisites reordered by transition likelihood; joker-1 Subtasks headers consolidated
 
 ### Changed
 
@@ -26,6 +26,7 @@ Format: [YYYY-MM-DD] — Description of change
 - [README.md] — [Jokers > Joker 2] stale placeholder description ("Available for future wildcard goal") replaced with joker-2's actual goal (Sport Luxury Vehicle) — predated joker-2 being assigned
 - [WORKFLOW.md] — [Note on Terminology] joker-1 tier example corrected — cited only "Tier 2/Tier 3" while joker-1's actual job-board tiers run Tier 1–4 plus Bonus/Global; reworded to avoid citing specific numbers
 - [joker-1] — [Prerequisites] accelerants reordered — In Progress items (10♥️, 9♣️) first, then the rest by likelihood of transitioning status soonest (A♦️, Q♦️, Q♣️, K♣️, A♣️), replacing the prior card-value/suit ordering
+- [joker-1] — [Subtasks] three `## Subtasks - X` headers consolidated into one `## Subtasks` header with bold sub-group labels, matching other dynamic cards' convention; redundant nested "Execution" label dropped
 
 ---
 
