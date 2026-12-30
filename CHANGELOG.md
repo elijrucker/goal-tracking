@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-30] — 09-clubs PROGRESS.md tracking redesigned to series-level completion; Claude Academy Introduction to Agent Skills completed and pruned; freeCodeCamp progress annotation updated
+## [2026-12-30] — 09-clubs PROGRESS.md tracking redesigned to series-level completion; Claude Academy Introduction to Agent Skills completed and pruned; freeCodeCamp progress annotation updated; joker-1 interview practice drills removed
 
 ### Changed
 
@@ -22,6 +22,7 @@ Format: [YYYY-MM-DD] — Description of change
 ### Removed
 
 - [09-clubs] — [Claude Academy > Introduction to Agent Skills] pruned — complete and logged, per the dynamic-card convention
+- [joker-1] — [Job Search & Preparation > Execution > Apply to target companies in Berlin > Interview practice drills] removed — sessions weren't taking place
 
 ---
 
