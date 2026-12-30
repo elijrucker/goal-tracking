@@ -249,10 +249,10 @@ Completing an Ace should feel like a transformative achievement in that suit's d
 - Prerequisite: Progress in Diamonds/Clubs suits
 - Enables: EU relocation, career advancement, salary increase for investment goals
 
-**Joker 2**: Available for future wildcard goal
+**Joker 2**: Own a Sport Luxury Vehicle
 
-- Reserved for unexpected opportunities or pivots
-- Emergency placeholder for new high-priority goals
+- The deck's one card reserved purely for personal enjoyment, counterbalancing the predominantly professional, academic, and health-focused goals elsewhere in the deck
+- Prerequisite: Joker 1 (financial foundation)
 
 ## Version History
 

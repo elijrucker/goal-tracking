@@ -54,4 +54,4 @@ Standing promotion triggers:
 
 ## Note on Terminology
 
-"Tier 2" / "Tier 3" here refer to the daily list's structure and are unrelated to any similarly-numbered tiers inside individual cards (e.g., joker-1's Tier 2/Tier 3 market segmentation for Berlin job search).
+"Tier 2" / "Tier 3" here refer to the daily list's structure and are unrelated to any similarly-numbered tiers inside individual cards (e.g., joker-1's job-board tier system for Berlin job search).

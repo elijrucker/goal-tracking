@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-30] — 09-clubs PROGRESS.md tracking redesigned to series-level completion; Claude Academy Introduction to Agent Skills completed and pruned; freeCodeCamp progress annotation updated; joker-1 interview practice drills removed
+## [2026-12-30] — 09-clubs PROGRESS.md tracking redesigned to series-level completion; Claude Academy Introduction to Agent Skills completed and pruned; freeCodeCamp progress annotation updated; joker-1 interview practice drills removed; stale joker-1 cross-references in README/WORKFLOW fixed
 
 ### Changed
 
@@ -23,6 +23,8 @@ Format: [YYYY-MM-DD] — Description of change
 
 - [09-clubs] — [Claude Academy > Introduction to Agent Skills] pruned — complete and logged, per the dynamic-card convention
 - [joker-1] — [Job Search & Preparation > Execution > Apply to target companies in Berlin > Interview practice drills] removed — sessions weren't taking place
+- [README.md] — [Jokers > Joker 2] stale placeholder description ("Available for future wildcard goal") replaced with joker-2's actual goal (Sport Luxury Vehicle) — predated joker-2 being assigned
+- [WORKFLOW.md] — [Note on Terminology] joker-1 tier example corrected — cited only "Tier 2/Tier 3" while joker-1's actual job-board tiers run Tier 1–4 plus Bonus/Global; reworded to avoid citing specific numbers
 
 ---
 
