@@ -48,11 +48,11 @@ _These are accelerants, not gates: the core goal (job offer) is achievable witho
 
 **Accelerants (supporting goals that increase hireability and speed completion, not gates on applying):**
 
-- [ ] A♦️ - AWS Certified Solutions Architect Associate (progress signal: Jack/King path completion certificates)
-- [ ] Q♣️ - Full-Stack Application
-- [/] 9♣️ - Interview Prep & Algorithmic Practice (readiness over quota — card's own target date falls past Joker 1's)
 - [/] 10♥️ - Complete Associate's Degree (visa exception already satisfied via current employer tenure)
+- [/] 9♣️ - Interview Prep & Algorithmic Practice (readiness over quota — card's own target date falls past Joker 1's)
+- [ ] A♦️ - AWS Certified Solutions Architect Associate (progress signal: Jack/King path completion certificates)
 - [ ] Q♦️ - CS50M
+- [ ] Q♣️ - Full-Stack Application
 - [ ] K♣️ - Testing/TDD Milestone
 - [ ] A♣️ - Open Source Contribution
       _(Prioritize open source projects with AWS integration — maximizes overlap with the certification track)_
@@ -94,6 +94,7 @@ _These are accelerants, not gates: the core goal (job offer) is achievable witho
 
 ## Progress Notes
 
+- [2026-12-30] [Prerequisites] Reordered: In Progress accelerants (10♥️, 9♣️) moved to the top, followed by the rest ranked by how soon each is likely to transition status — A♦️ (already Preparing), Q♦️ (shallowest hard dependency chain, only 5♣️), Q♣️ (needs 5♣️→7♣️→J♣️), K♣️ (blocked behind Q♣️'s full chain plus 4♣️), A♣️ (blocked behind both Q♣️'s and K♣️'s full chains — deepest). Previously ordered by card value/suit with no signal for prioritization.
 - [2026-12-30] [Job Search & Preparation > Execution > Apply to target companies in Berlin] "Interview practice drills" subtask removed (cadence, restarted 2026-12-21, wasn't actually taking place). Interview prep itself remains tracked via 9♣️ as a Prerequisite; this was only the joker-1-side cadence tracker. Rationale: a regular writing practice schedule still makes sense for application correspondence (German Writing Practice retained), but dry-run/practice interviews are better deferred until positive feedback on at least one application — at that point the dry run can be tailored to the specific position rather than generic. Resume interview drills once that trigger is hit.
 - [2026-12-21] Cadence restarted after fall semester: two fixed 90-minute sessions per week (Session A: 1-2 tailored applications, English and German resumes submitted together; Session B: pipeline work such as outreach, company research, Java app portfolio). Applications per week is a ceiling, not a commitment. Review in first week of January: if both sessions were hit every week, consider a third slot; if not, shrink before the spring semester.
 - [2026-11-03] [Profile, Portfolio & Credentials > Ensure 3 strong portfolio projects are live and documented] "First Pluralsight Java path project live as a portfolio project" subtask replaced with "technical-writing-portfolio" (a plain GitHub repo of technical writing samples, viewable by a stranger, with a README explaining the collection). Pluralsight Java path projects deemphasized in favor of personal projects — a Pluralsight-path project is a lightly-refactored exercise, not an original showcase of independent work the way Project 3 and this new portfolio are. See REFLECTIONS.md (2026-11-03) for the broader portfolio-strategy rationale.
