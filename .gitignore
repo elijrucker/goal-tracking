@@ -1,2 +1,6 @@
-# Ignore all Claude Code config, including memory
+# Ignore all Claude Code config, including memory, except the committed
+# sensitive-data pre-commit hook and the settings.json that registers it
 .claude/*
+!.claude/settings.json
+!.claude/hooks/
+!.claude/hooks/check-sensitive-commit.sh
