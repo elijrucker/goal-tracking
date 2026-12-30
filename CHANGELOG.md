@@ -5,21 +5,15 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-30] — 09-clubs PROGRESS.md tracking redesigned to series-level completion; Claude Academy Introduction to Agent Skills completed and pruned; freeCodeCamp progress annotation updated; joker-1 interview practice drills removed; stale joker-1 cross-references in README/WORKFLOW fixed; joker-1 Prerequisites reordered by transition likelihood; joker-1 Subtasks headers consolidated; German Writing Practice relocated; job offer/visa subtasks split cleanly; oral communication subtasks added to Pass technical interviews
+## [2026-12-30] — 09-clubs PROGRESS.md tracking redesigned; Claude Academy Introduction to Agent Skills completed and pruned; joker-1 Job Search & Preparation restructured; joker-1 Prerequisites reordered; stale joker-1 cross-references fixed
 
 ### Changed
 
-- [09-clubs] — [freeCodeCamp Certified Full-Stack Developer Curriculum] annotation updated (2026-12-30; Web Design; Build an Event Hub)
-- [09-clubs] — [Claude Academy > Introduction to Agent Skills] marked in progress, reordered to the top of the Claude Academy series
-- [PROGRESS.md] — [On the Board > 9♣️] Subtask Progress (0/12\*, already stale — recount under the old method yielded 0/11) replaced with 0/5 Series\* — series-level completion across the card's five top-level subtask groups, removing the need to re-derive the fraction each time a dynamic series gains or prunes a child; footnote rewritten to match
-- [CLAUDE.md] — [Subtask Tree Retention] 09-clubs' tracking description updated to reflect the series-level signal
-- [09-clubs] — [Progress Notes] added (2026-12-30; rationale for the tracking redesign, superseding 2026-11-05)
-- [README.md] — [Jokers > Joker 2] stale placeholder description ("Available for future wildcard goal") replaced with joker-2's actual goal (Sport Luxury Vehicle) — predated joker-2 being assigned
-- [WORKFLOW.md] — [Note on Terminology] joker-1 tier example corrected — cited only "Tier 2/Tier 3" while joker-1's actual job-board tiers run Tier 1–4 plus Bonus/Global; reworded to avoid citing specific numbers
-- [joker-1] — [Prerequisites] accelerants reordered — In Progress items (10♥️, 9♣️) first, then the rest by likelihood of transitioning status soonest (A♦️, Q♦️, Q♣️, K♣️, A♣️), replacing the prior card-value/suit ordering
-- [joker-1] — [Subtasks] three `## Subtasks - X` headers consolidated into one `## Subtasks` header with bold sub-group labels, matching other dynamic cards' convention; redundant nested "Execution" label dropped
-- [joker-1] — [Job Search & Preparation] "German Writing Practice" moved from "Apply to target companies in Berlin" to "Pass technical interviews" — communication skills are tested at the interview stage, not the application stage; "Pass technical interviews" marked in progress to match
-- [joker-1] — [Job Search & Preparation] "Receive and negotiate job offer" / "Accept offer and begin visa process" re-split into "Receive, negotiate, and accept job offer" and "Begin visa process (D-visa via German consulate)" — removes the overlap where "accept" spanned both tasks
+- [09-clubs] — freeCodeCamp annotation updated (2026-12-30; Web Design; Build an Event Hub); Claude Academy > Introduction to Agent Skills marked in progress and reordered to the top
+- [09-clubs/PROGRESS.md/CLAUDE.md] — On the Board 9♣️ signal redesigned from a stale raw fraction (0/12\*, actually 0/11) to series-level completion across the card's five top-level subtask groups (0/5 Series\*); footnote, CLAUDE.md's Subtask Tree Retention description, and a 09-clubs Progress Notes entry updated to match
+- [README.md/WORKFLOW.md] — stale joker-1 cross-references fixed: README's Joker 2 placeholder replaced with its actual goal (Sport Luxury Vehicle); WORKFLOW's terminology example reworded to avoid citing specific tier numbers (joker-1's job-board tiers actually run 1–4, not just 2/3)
+- [joker-1] — [Prerequisites] reordered by status and transition likelihood: In Progress items (10♥️, 9♣️) first, then A♦️, Q♦️, Q♣️, K♣️, A♣️ ranked by how soon each clears its own gating chain
+- [joker-1] — [Job Search & Preparation] subtask group restructured: three `## Subtasks - X` headers consolidated into one `## Subtasks` with bold sub-group labels (redundant "Execution" label dropped); German Writing Practice moved under "Pass technical interviews" (communication skills are tested there, not at the application stage); "Receive and negotiate job offer"/"Accept offer and begin visa process" re-split into "Receive, negotiate, and accept job offer" and "Begin visa process (D-visa via German consulate)" to remove task overlap
 
 ### Completed
 
@@ -28,11 +22,11 @@ Format: [YYYY-MM-DD] — Description of change
 ### Removed
 
 - [09-clubs] — [Claude Academy > Introduction to Agent Skills] pruned — complete and logged, per the dynamic-card convention
-- [joker-1] — [Job Search & Preparation > Execution > Apply to target companies in Berlin > Interview practice drills] removed — sessions weren't taking place
+- [joker-1] — [Job Search & Preparation > Apply to target companies in Berlin > Interview practice drills] removed — sessions weren't taking place; deferred until positive feedback on at least one application, so dry runs can be tailored to a specific position
 
 ### Added
 
-- [joker-1] — [Job Search & Preparation > Pass technical interviews] three subtasks added acknowledging the oral communication component — German Speaking Practice, Technical explanation practice, Record/review answers to common technical interview questions (self-practice only, left Not Started for now)
+- [joker-1] — [Pass technical interviews] three subtasks added for the oral communication component — German Speaking Practice, Technical explanation practice, self-practice interview Q&A (left Not Started)
 
 ---
 
