@@ -5,12 +5,16 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-30] — 09-clubs Claude Academy started on Introduction to Agent Skills; freeCodeCamp progress annotation updated
+## [2026-12-30] — 09-clubs Claude Academy Introduction to Agent Skills completed; freeCodeCamp progress annotation updated
 
 ### Changed
 
 - [09-clubs] — [freeCodeCamp Certified Full-Stack Developer Curriculum] annotation updated (2026-12-30; Web Design; Build an Event Hub)
 - [09-clubs] — [Claude Academy > Introduction to Agent Skills] marked in progress, reordered to the top of the Claude Academy series
+
+### Completed
+
+- [09-clubs] — [Claude Academy > Introduction to Agent Skills] marked complete
 
 ---
 
