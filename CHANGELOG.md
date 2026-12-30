@@ -5,7 +5,7 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-30] — 09-clubs Claude Academy Introduction to Agent Skills completed; freeCodeCamp progress annotation updated
+## [2026-12-30] — 09-clubs Claude Academy Introduction to Agent Skills completed and pruned; freeCodeCamp progress annotation updated
 
 ### Changed
 
@@ -15,6 +15,10 @@ Format: [YYYY-MM-DD] — Description of change
 ### Completed
 
 - [09-clubs] — [Claude Academy > Introduction to Agent Skills] marked complete
+
+### Removed
+
+- [09-clubs] — [Claude Academy > Introduction to Agent Skills] pruned — complete and logged, per the dynamic-card convention
 
 ---
 
