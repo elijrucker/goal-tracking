@@ -6,7 +6,7 @@ A running record of completed cards, milestones, and reflections. Updated each t
 
 ## Summary
 
-- **Cards Completed**: 5 / 52
+- **Cards Completed**: 4 / 52
 - **Cards In Progress**: 6
 - **Cards Preparing**: 6
 - **Cards Deferred**: 8
@@ -20,16 +20,16 @@ A running record of completed cards, milestones, and reflections. Updated each t
 | ----------- | --------- | ----------- | --------- | -------- | ----------- | ------ |
 | ♦️ Diamonds | 2         | 0           | 2         | 3        | 6           | 13     |
 | ♣️ Clubs    | 1         | 1           | 3         | 0        | 8           | 13     |
-| ♠️ Spades   | 1         | 1           | 0         | 1        | 11          | 14     |
+| ♠️ Spades   | 0         | 1           | 0         | 1        | 11          | 13     |
 | ♥️ Hearts   | 1         | 3           | 0         | 4        | 5           | 13     |
 | 🃏 Jokers   | 0         | 1           | 1         | 0        | 0           | 2      |
-| **Total**   | **5**     | **6**       | **6**     | **8**    | **30**      | **55** |
+| **Total**   | **4**     | **6**       | **6**     | **8**    | **30**      | **54** |
 
 ### Completion by Color Tier
 
 | Tier                    | Completed | In Progress | Total |
 | ----------------------- | --------- | ----------- | ----- |
-| 🟢 Green (Foundational) | 4         | 1           | 13    |
+| 🟢 Green (Foundational) | 3         | 1           | 12    |
 | 🔵 Blue (Moderate)      | 1         | 1           | 12    |
 | 🟡 Yellow (Substantial) | 0         | 1           | 8     |
 | 🟠 Orange (Advanced)    | 0         | 1           | 8     |
@@ -39,7 +39,7 @@ A running record of completed cards, milestones, and reflections. Updated each t
 
 | Card | Goal                             | Status      | Subtask Progress    |
 | ---- | -------------------------------- | ----------- | ------------------- |
-| 3♠️  | The Mythical Man-Month (V2)      | In Progress | 12/20               |
+| 3♠️  | The Mythical Man-Month (V2)      | In Progress | 16/20               |
 | 7♥️  | Weight Loss: 50 lbs              | In Progress | 0/6                 |
 | 10♥️ | Complete Associate's Degree      | In Progress | 54/63 units         |
 | 🃏1  | Software Developer Job in Berlin | In Progress | 0/7 Prerequisites\* |
