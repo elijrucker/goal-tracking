@@ -43,7 +43,7 @@ A running record of completed cards, milestones, and reflections. Updated each t
 | 7♥️  | Weight Loss: 50 lbs              | In Progress | 0/6                 |
 | 10♥️ | Complete Associate's Degree      | In Progress | 54/63 units         |
 | 🃏1  | Software Developer Job in Berlin | In Progress | 0/7 Prerequisites\* |
-| 9♣️  | Interview Prep & Algorithmic Practice | In Progress | 0/12\*              |
+| 9♣️  | Interview Prep & Algorithmic Practice | In Progress | 0/5 Series\*        |
 | A♥️  | Complete Bachelor's Degree       | In Progress | Pending transfer credit evaluation |
 
 \* 🃏1 tracks Prerequisite completion (AWS Cert, Full-Stack App, Interview Prep & Algorithmic Practice, Associate's
@@ -51,12 +51,15 @@ Degree, CS50M, Testing/TDD Milestone, Open Source Contribution) instead of a sub
 joker-1's Subtasks tree prunes closed entries after logging, so it doesn't hold cumulative
 progress the way static/linear-curriculum cards do — see "Subtask Tree Retention" in CLAUDE.md.
 
-\* 9♣️ counts Claude Academy, LeetCode, and the freeCodeCamp Certified Full-Stack Developer Curriculum as single
-parent-level tasks (not their individual children) in this fraction — all three are dynamic series that prune
-closed children after logging (per "Subtask Tree Retention" in CLAUDE.md), so counting children directly would
-cycle rather than accumulate as the series progresses. Each flips to complete only once its own series is fully
-done — freeCodeCamp's has no fixed completion target, so it's tracked for daily interaction only and may never
-flip to complete.
+\* 9♣️ tracks series-level completion across its five top-level subtask groups rather than a raw subtask
+fraction — Data Structures and Algorithms Specialization (in progress), Claude Academy (in progress), Read
+Cracking the Coding Interview (not started), LeetCode (in progress), and freeCodeCamp Certified Full-Stack
+Developer Curriculum (active, no fixed completion target — may never flip to complete). Replaces the
+parent-level-unit fraction used from 2026-11-05: Claude Academy, LeetCode, and freeCodeCamp are all dynamic
+series that prune closed children after logging (per "Subtask Tree Retention" in CLAUDE.md), so a raw fraction
+needed re-deriving every time one gained or lost a child — the count had already drifted stale (0/12 shown,
+0/11 actual under that method) before this redesign. Each of the five groups flips to complete only once
+fully done.
 
 ---
 

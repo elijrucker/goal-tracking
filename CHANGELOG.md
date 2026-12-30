@@ -5,12 +5,15 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
-## [2026-12-30] — 09-clubs Claude Academy Introduction to Agent Skills completed and pruned; freeCodeCamp progress annotation updated
+## [2026-12-30] — 09-clubs PROGRESS.md tracking redesigned to series-level completion; Claude Academy Introduction to Agent Skills completed and pruned; freeCodeCamp progress annotation updated
 
 ### Changed
 
 - [09-clubs] — [freeCodeCamp Certified Full-Stack Developer Curriculum] annotation updated (2026-12-30; Web Design; Build an Event Hub)
 - [09-clubs] — [Claude Academy > Introduction to Agent Skills] marked in progress, reordered to the top of the Claude Academy series
+- [PROGRESS.md] — [On the Board > 9♣️] Subtask Progress (0/12\*, already stale — recount under the old method yielded 0/11) replaced with 0/5 Series\* — series-level completion across the card's five top-level subtask groups, removing the need to re-derive the fraction each time a dynamic series gains or prunes a child; footnote rewritten to match
+- [CLAUDE.md] — [Subtask Tree Retention] 09-clubs' tracking description updated to reflect the series-level signal
+- [09-clubs] — [Progress Notes] added (2026-12-30; rationale for the tracking redesign, superseding 2026-11-05)
 
 ### Completed
 
