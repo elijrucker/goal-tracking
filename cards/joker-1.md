@@ -78,8 +78,8 @@ _These are accelerants, not gates: the core goal (job offer) is achievable witho
 - [/] Apply to target companies in Berlin
   - [/] Last application submitted (2026-09-22)
   - [/] Last worked on an application (2026-09-25)
+- [/] Pass technical interviews
   - [/] German Writing Practice — daily (2026-09-25)
-- [ ] Pass technical interviews
 - [ ] Receive and negotiate job offer
 - [ ] Accept offer and begin visa process
 
@@ -94,6 +94,7 @@ _These are accelerants, not gates: the core goal (job offer) is achievable witho
 
 ## Progress Notes
 
+- [2026-12-30] [Job Search & Preparation] "German Writing Practice" relocated from under "Apply to target companies in Berlin" to "Pass technical interviews" — written and oral communication skills are what the interview stage actually tests, not the application stage. "Pass technical interviews" flipped from Not Started to In Progress to reflect its new active child.
 - [2026-12-30] [Subtasks] Collapsed three separate `## Subtasks - X` headers (Profile Portfolio & Credentials / Job Search & Preparation / Relocation Logistics) into a single `## Subtasks` header with bold sub-group labels, matching the convention used elsewhere in the deck for dynamic cards (e.g. 10-hearts). Also dropped the nested "Execution" label under Job Search & Preparation — it was the only subgroup there, so it added nesting without distinguishing anything. Earlier Progress Notes breadcrumbs that include "> Execution >" predate this change and are left as-is; new entries drop that segment.
 - [2026-12-30] [Prerequisites] Reordered: In Progress accelerants (10♥️, 9♣️) moved to the top, followed by the rest ranked by how soon each is likely to transition status — A♦️ (already Preparing), Q♦️ (shallowest hard dependency chain, only 5♣️), Q♣️ (needs 5♣️→7♣️→J♣️), K♣️ (blocked behind Q♣️'s full chain plus 4♣️), A♣️ (blocked behind both Q♣️'s and K♣️'s full chains — deepest). Previously ordered by card value/suit with no signal for prioritization.
 - [2026-12-30] [Job Search & Preparation > Execution > Apply to target companies in Berlin] "Interview practice drills" subtask removed (cadence, restarted 2026-12-21, wasn't actually taking place). Interview prep itself remains tracked via 9♣️ as a Prerequisite; this was only the joker-1-side cadence tracker. Rationale: a regular writing practice schedule still makes sense for application correspondence (German Writing Practice retained), but dry-run/practice interviews are better deferred until positive feedback on at least one application — at that point the dry run can be tailored to the specific position rather than generic. Resume interview drills once that trigger is hit.
