@@ -10,7 +10,7 @@ A running record of completed cards, milestones, and reflections. Updated each t
 - **Cards In Progress**: 6
 - **Cards Preparing**: 6
 - **Cards Deferred**: 8
-- **Current Streak**: 5 cards
+- **Total Completions**: 5 — includes a card's superseded version once its slot reopens (e.g. 03-spades V1)
 - **Last Completed**: 5♥️ Weight Loss: 25 lbs (2026-06-14)
 - **Deck Started**: 2026-02-13
 
