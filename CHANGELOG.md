@@ -5,6 +5,14 @@ Format: [YYYY-MM-DD] — Description of change
 
 ---
 
+## [2026-12-30] — 09-clubs freeCodeCamp progress annotation updated
+
+### Changed
+
+- [09-clubs] — [freeCodeCamp Certified Full-Stack Developer Curriculum] annotation updated (2026-12-30; Web Design; Build an Event Hub)
+
+---
+
 ## [2026-12-29] — 10-hearts Spring 27 enrollment finalized; Inter-Semester merged into Spring 27; math elective renamed; Outstanding Requirements block added
 
 ### Changed
